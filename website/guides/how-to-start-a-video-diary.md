@@ -14,15 +14,15 @@ generator: scripts/build_agent_files.py
 
 By [Riccardo Carlotto](https://videodiary.io/about) · Updated November 2026
 
-Starting a video diary sounds simple — point the camera at yourself and talk — and honestly, it is. The hard part isn't the recording; it's showing up again tomorrow. This guide gives you a realistic routine for starting a video journal you'll still be keeping six months from now.
+Starting a video diary sounds simple: point the camera at yourself and talk. It is that simple. The hard part is showing up again tomorrow. This guide gives you a realistic routine for starting a video journal you'll still be keeping six months from now.
 
 ## Why a video diary instead of a notebook?
 
-A written journal keeps your words. A video diary keeps *you*: your voice on a tired Tuesday, the sunlight in your kitchen, the way you laugh when something finally went right. When you rewatch an entry a year later, you don't just remember the day — you're back in it. (More on this in our guide to the [benefits of video journaling](https://videodiary.io/guides/benefits-of-video-journaling).)
+A written journal keeps your words. A video diary keeps *you*: your voice on a tired Tuesday, the sunlight in your kitchen, the way you laugh when something finally went right. When you rewatch an entry a year later, you're back in the day instead of remembering it. (More on this in our guide to the [benefits of video journaling](https://videodiary.io/guides/benefits-of-video-journaling).)
 
 ## Step 1: Anchor it to a moment you already have
 
-Don't schedule journaling like a meeting. Attach it to something that already happens every day: the minute after you get into bed, the walk home, your first coffee. Habits stick when they ride on existing routines. If you need a nudge, set one gentle reminder — not five.
+Don't schedule journaling like a meeting. Attach it to something that already happens every day: the minute after you get into bed, the walk home, your first coffee. Habits stick when they ride on existing routines. If you need a nudge, set one gentle reminder, not five.
 
 ## Step 2: Keep entries under two minutes
 
@@ -32,17 +32,17 @@ The biggest beginner mistake is recording ten-minute monologues. They're exhaust
 
 "So… today was a day" is how most unprompted entries begin. Instead, answer one question per entry: *What made today different? What am I avoiding? What do I want to remember about this week?* We've collected [30 video journal prompts](https://videodiary.io/guides/video-journal-prompts) if you want a supply.
 
-## Step 4: Don't perform — just talk
+## Step 4: Talk, don't perform
 
-One take. No retakes, no good lighting, no filters. The moment you start optimizing how you look, you've turned your diary into content, and content is a chore. A video diary is the one place on camera where nobody is watching — keep it that way.
+One take. No retakes, no good lighting, no filters. The moment you start optimizing how you look, you've turned your diary into content, and content is a chore. A video diary is the one place on camera where nobody is watching. Keep it that way.
 
 ## Step 5: Attach a mood
 
-A quick "how did today feel?" tag turns a pile of clips into a record of patterns. After a few weeks you can see which weeks lifted you and which drained you — often before you'd have noticed it yourself.
+A quick "how did today feel?" tag turns a pile of clips into a record of patterns. After a few weeks you can see which weeks lifted you and which drained you, often before you'd have noticed it yourself.
 
 ## Step 6: Rewatch monthly
 
-This is the step people skip, and it's where the whole practice pays off. Once a month, scroll back through your calendar and watch two or three old entries. You'll be surprised how much changed — and how much the person on screen deserves a bit more credit than you gave yourself at the time.
+This is the step people skip, and it's where the whole practice pays off. Once a month, scroll back through your calendar and watch two or three old entries. You'll be surprised how much changed, and how much more credit the person on screen deserves than you gave yourself at the time.
 
 ## What should I say in my first video diary entry?
 
@@ -50,7 +50,7 @@ In your first video diary entry, say where you are, how today went, and why you'
 
 ## What if I miss a day?
 
-If you miss a day, record tomorrow and don't make up for it. A video diary isn't a streak you can break; it's a calendar with some empty squares, and the empty squares tell you something too. Two missed days in a row is the real warning sign. When that happens, make the next entry tiny: ten seconds, one sentence, done. The habit only needs you to come back, not to catch up.
+If you miss a day, record tomorrow and don't make up for it. A video diary is a calendar with some empty squares, not a streak you can break, and the empty squares tell you something too. Two missed days in a row is the real warning sign. When that happens, make the next entry tiny: ten seconds, one sentence, done. The habit only needs you to come back, not to catch up.
 
 ## How much storage does a video diary take?
 
@@ -64,11 +64,11 @@ No, you don't need to show your face in a video diary. Some people film the view
 
 Video Diary was built around exactly this routine, and removes every excuse between you and your first entry:
 
-- **No setup:** no account, no onboarding quiz. Open the app and the camera is ready — tap the red REC button and you're journaling.
+- **No setup:** no account, no onboarding quiz. Open the app and the camera is ready. Tap the red REC button and you're journaling.
 - **A fresh prompt every day** sits right on the record screen (like *"What brings you comfort today?"*), so step 3 is handled for you.
 - **Mood tracking built in:** tag each entry with a mood and add an optional written note.
 - **A calendar of your days:** every entry lands on its date, so your monthly rewatch feels like flipping through a diary.
-- **Customizable reminders** nudge you at the moment you chose — and stay quiet otherwise.
+- **Customizable reminders** nudge you at the moment you chose and stay quiet otherwise.
 
 [Download Video Diary free on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8) and record your first entry tonight. Future you is already grateful.
 
@@ -78,12 +78,12 @@ Video Diary was built around exactly this routine, and removes every excuse betw
 
 ## Keep reading
 
-- [30 video journal prompts](https://videodiary.io/guides/video-journal-prompts): Never face a blank camera — prompts for gratitude, growth, and everyday life.
-- [Benefits of video journaling](https://videodiary.io/guides/benefits-of-video-journaling): What video captures that written journals can't — and what the research says.
+- [30 video journal prompts](https://videodiary.io/guides/video-journal-prompts): Prompts for gratitude, growth and ordinary days, so you never face a blank camera.
+- [Benefits of video journaling](https://videodiary.io/guides/benefits-of-video-journaling): What video captures that written journals can't, and what the research says.
 - [One second a day, one movie a year](https://videodiary.io/guides/one-second-a-day-video-journal): How to record a tiny clip every day and turn a year into a film.
 
 ## Start your video diary today
 
-Free on the App Store · Built for iPhone
+Free on the App Store · Built for iPhone and iPad
 
 [Download Video Diary on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8)

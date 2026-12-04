@@ -13,7 +13,7 @@ Write to those two questions and the article does the persuading without a singl
 
 ## Levers that work
 
-**Specificity beats superlatives.** "Opens straight to the camera — one tap from home screen to recording" is persuasive. "The easiest journaling app ever" is noise. Concrete claims are checkable, and checkable claims get believed.
+**Specificity beats superlatives.** "Opens straight to the camera, one tap from home screen to recording" is persuasive. "The easiest journaling app ever" is noise. Concrete claims are checkable, and checkable claims get believed.
 
 **Costly honesty.** Naming a competitor that beats you, or a case where your own app is the wrong choice, measurably increases trust in everything else you say. This is why the roundup and comparison templates require it. Readers have well-tuned detectors for one-sided pages, and so do ranking systems.
 
@@ -42,7 +42,7 @@ Two CTAs. More reads as desperation and dilutes both.
 
 Both links carry the tracking parameters. See `seo-technical.md`.
 
-Wording: lead with the outcome and the absence of friction. "Start your video diary — free, no account" beats "Download now". Avoid urgency verbs on a product with no deadline; there is no reason to hurry and pretending otherwise reads as cheap.
+Wording: lead with the outcome and the absence of friction. "Start your video diary: free, no account" beats "Download now". Avoid urgency verbs on a product with no deadline; there is no reason to hurry and pretending otherwise reads as cheap.
 
 ## Never do these
 

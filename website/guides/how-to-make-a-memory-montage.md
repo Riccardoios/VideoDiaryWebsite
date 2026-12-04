@@ -14,27 +14,27 @@ generator: scripts/build_agent_files.py
 
 By [Riccardo Carlotto](https://videodiary.io/about) · Updated November 2026
 
-A memory montage — dozens of short, real clips from your life stitched into one film — is the single most rewatchable thing you'll ever make. Not the polished vacation edit: the montage of ordinary Tuesdays, bad-hair mornings, and friends mid-laugh. Here's how to make one, from the recording habit to the final movie, without touching a video editor.
+A memory montage (dozens of short, real clips from your life stitched into one film) is the most rewatchable thing you'll make. Not the polished vacation edit: the montage of ordinary Tuesdays, bad-hair mornings, and friends mid-laugh. Here's how to make one, from the recording habit to the final movie, without touching a video editor.
 
 ## Why do memory montages hit so hard?
 
-Memory montages hit hard because they pack dozens of separate days into a few minutes. Photos freeze a moment; a montage replays a *season of your life* at high density. Sixty clips in three minutes means your brain gets hit with sixty distinct memories — the apartment you moved out of, the song that was everywhere, the person you hadn't met yet in January. It's the closest thing to time travel a phone can produce.
+Memory montages hit hard because they pack dozens of separate days into a few minutes. Photos freeze a moment; a montage replays a *season of your life* at high density. Sixty clips in three minutes means your brain gets hit with sixty distinct memories: the apartment you moved out of, the song that was everywhere, the person you hadn't met yet in January. It's the closest thing to time travel a phone can produce.
 
 ## Step 1: Record short clips, consistently
 
-The montage is made months before you generate it — one small clip at a time. A few seconds most days is plenty. Capture ordinary things on purpose: your street, your desk, dinner cooking. (The [one-second-a-day method](https://videodiary.io/guides/one-second-a-day-video-journal) is the classic version of this habit.)
+The montage is made months before you generate it, one small clip at a time. A few seconds most days is plenty. Capture ordinary things on purpose: your street, your desk, dinner cooking. (The [one-second-a-day method](https://videodiary.io/guides/one-second-a-day-video-journal) is the classic version of this habit.)
 
 ## Step 2: Keep clips in one organized place
 
-The camera roll is where montages go to die — your daily clips drown between screenshots and memes, and assembling them later becomes an archaeology project. Keep diary clips in a dedicated app that pins each one to its date on a calendar. Organization you don't have to do is the only kind that happens.
+The camera roll is where montages go to die. Your daily clips drown between screenshots and memes, and assembling them later becomes an archaeology project. Keep diary clips in a dedicated app that pins each one to its date on a calendar. Organization you don't have to do is the only kind that happens.
 
 ## Step 3: Should you make a monthly or a yearly montage?
 
-Make both, because the same habit feeds both. **Monthly montages** are quick serotonin — thirty clips, a minute long, perfect for a Sunday evening. **Yearly montages** are the keepsake: the film of your year, watched every December for the rest of your life.
+Make both, because the same habit feeds both. **Monthly montages** are a quick lift: thirty clips, a minute long, right for a Sunday evening. **Yearly montages** are the keepsake: the film of your year, watched every December for the rest of your life.
 
 ## Step 4: Let the app assemble it
 
-Manual editing is why most people make exactly one montage and never repeat it. A built-in montage maker takes the clips in chronological order and renders the movie for you — the difference between a two-hour project and a single tap.
+Manual editing is why most people make exactly one montage and never repeat it. A built-in montage maker takes the clips in chronological order and renders the movie for you, which turns a two-hour project into a single tap.
 
 ## Step 5: Save it, rewatch it, repeat
 
@@ -50,7 +50,7 @@ Yes, you can make a montage from videos already on your phone. On iPhone, Apple'
 
 ## What makes a memory montage worth rewatching?
 
-A memory montage is worth rewatching when it's full of ordinary days, not just highlights. Birthdays and holidays are already in your camera roll. What you can't get back is the Tuesday commute, the old kitchen, the friend you saw every week that year. Record those, keep the clips in date order, and the film tells the story of the year without you editing anything.
+A memory montage is worth rewatching when it's full of ordinary days as well as highlights. Birthdays and holidays are already in your camera roll. What you can't get back is the Tuesday commute, the old kitchen, the friend you saw every week that year. Record those, keep the clips in date order, and the film tells the story of the year without you editing anything.
 
 ## How do I keep my montage safe?
 
@@ -60,7 +60,7 @@ Keep both the finished montage and the original clips, and store a copy off your
 
 Video Diary has the whole pipeline built in:
 
-- **Daily clips, organized automatically:** every video you record lands on its calendar day — your raw material collects itself.
+- **Daily clips, organized automatically:** every video you record lands on its calendar day, so your raw material collects itself.
 - **One-tap montage maker:** open the Gallery tab and hit *Create Montage*. The app combines your daily videos into one movie, with a progress indicator while it renders.
 - **Montages live beside your diary** in their own Gallery filter, ready to rewatch anytime.
 - **Any clip length:** one-second days and two-minute days mix happily in the same film.
@@ -77,6 +77,6 @@ Video Diary has the whole pipeline built in:
 
 ## Start your video diary today
 
-Free on the App Store · Built for iPhone
+Free on the App Store · Built for iPhone and iPad
 
 [Download Video Diary on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8)

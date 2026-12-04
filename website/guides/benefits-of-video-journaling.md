@@ -14,11 +14,11 @@ generator: scripts/build_agent_files.py
 
 By [Riccardo Carlotto](https://videodiary.io/about) · Updated November 2026
 
-Journaling is one of the best-documented self-care habits there is: research on expressive writing links it to lower stress, better emotional processing, and sharper self-awareness. But most people who try a written journal quietly abandon it by February. Video journaling keeps the benefits — and fixes the part that makes people quit.
+Journaling is one of the best-documented self-care habits there is: research on expressive writing links it to lower stress, better emotional processing, and sharper self-awareness. But most people who try a written journal quietly abandon it by February. Video journaling keeps the benefits and fixes the part that makes people quit.
 
 ## 1. Video captures what writing can't
 
-A page holds your words. A video holds your voice cracking a little, your tired eyes, the rain on the window behind you, your dog wandering into frame. These details vanish from memory within weeks — but video keeps them. Rewatching an entry from a year ago isn't like reading about a day; it's like visiting it.
+A page holds your words. A video holds your voice cracking a little, your tired eyes, the rain on the window behind you, your dog wandering into frame. These details vanish from memory within weeks, but video keeps them. Rewatching an entry from a year ago is closer to visiting the day than reading about it.
 
 ## 2. It's faster, so you actually do it
 
@@ -30,28 +30,28 @@ There's a reason "thinking out loud" is a phrase. Speaking forces you to turn a 
 
 ## 4. You literally see yourself change
 
-This one is unique to video: watching yourself from six months ago, you notice things no written record shows — you're calmer now, or you smile more, or that thing you were terrified about turned out fine. It builds a kind of self-compassion that's hard to get any other way.
+This one is unique to video: watching yourself from six months ago, you notice things no written record shows: you're calmer now, or you smile more, or that thing you were terrified about turned out fine. It builds a kind of self-compassion that's hard to get any other way.
 
 ## 5. Emotional processing, out loud
 
-Saying a worry to the camera gets it out of the loop in your head. Many people use their video diary the way others use a long walk or a phone call with a friend — a pressure valve at the end of the day. (We cover this in depth in [video journaling for mental health](https://videodiary.io/guides/video-journaling-for-mental-health).)
+Saying a worry to the camera gets it out of the loop in your head. Many people use their video diary the way others use a long walk or a phone call with a friend, as a pressure valve at the end of the day. (We cover this in depth in [video journaling for mental health](https://videodiary.io/guides/video-journaling-for-mental-health).)
 
 ## 6. Mood patterns become visible
 
 Pair each entry with a quick mood tag and your diary doubles as a mood tracker. Over weeks, patterns emerge: the job stress that peaks on Sundays, the lift you get from seeing friends. Awareness like that is the first step to changing anything. Not every mood tracker can hold a video, though; here are [the ones that can](https://videodiary.io/guides/mood-tracker-video-journal).
 
-## 7. It becomes a time capsule — automatically
+## 7. It becomes a time capsule without extra work
 
-The ordinary days are the ones you'll want back: the commute, the old apartment, the friend who moved away. A video diary preserves them without you trying. String your clips together and you have a film of your year — something no notebook can offer.
+The ordinary days are the ones you'll want back: the commute, the old apartment, the friend who moved away. A video diary preserves them without you trying. String your clips together and you have a film of your year, which no notebook can give you.
 
 ## Is video journaling better than writing?
 
 Video journaling is better than writing for speed, emotional detail and rewatching, and worse for searching and for privacy in public places. Here's how the two compare point by point:
 
-- **Speed:** video wins — 1–2 minutes vs 10–15 minutes per entry.
-- **Emotional detail:** video wins — tone, face, and place are all preserved.
-- **Reflection while creating:** tie — speaking and writing both force clarity.
-- **Privacy needs:** video demands more care — choose an app that keeps entries on your device, with no AI processing. (See [keeping a private video diary](https://videodiary.io/guides/private-video-diary).)
+- **Speed:** video wins, 1–2 minutes vs 10–15 minutes per entry.
+- **Emotional detail:** video wins, because tone, face, and place are all preserved.
+- **Reflection while creating:** a tie, since speaking and writing both force clarity.
+- **Privacy needs:** video demands more care, so choose an app that keeps entries on your device, with no AI processing. (See [keeping a private video diary](https://videodiary.io/guides/private-video-diary).)
 
 ## How long before you notice the benefits?
 
@@ -63,17 +63,17 @@ Yes, video journaling still works if you hate being on camera, because nobody el
 
 ## Getting these benefits with Video Diary
 
-Video Diary is a journaling app designed around the benefits above — and nothing else:
+Video Diary is a journaling app designed around the benefits above and nothing else:
 
 - **One-tap recording** keeps the habit cost near zero (benefit #2).
 - **Daily prompts** give your thinking-out-loud a starting point (#3).
 - **Mood tracking with an Insight view** makes your patterns visible (#6).
 - **The montage maker** turns your entries into a movie of your year (#7).
-- **No AI, no feed, no sharing:** your diary stays a diary (#4, #5 — honesty needs privacy).
+- **No AI, no feed, no sharing:** your diary stays a diary (#4, #5: honesty needs privacy).
 
-[Get Video Diary free on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8) and give the habit two weeks — that's usually all it takes.
+[Get Video Diary free on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8) and give the habit two weeks. That's usually enough to know.
 
-![Video Diary calendar filled with daily video journal entries — the benefit of a visual journaling habit](https://videodiary.io/assets/screenshot-1.png)
+![Video Diary calendar filled with daily video journal entries, the payoff of a visual journaling habit](https://videodiary.io/assets/screenshot-1.png)
 
 ## Keep reading
 
@@ -83,6 +83,6 @@ Video Diary is a journaling app designed around the benefits above — and nothi
 
 ## Start your video diary today
 
-Free on the App Store · Built for iPhone
+Free on the App Store · Built for iPhone and iPad
 
 [Download Video Diary on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8)

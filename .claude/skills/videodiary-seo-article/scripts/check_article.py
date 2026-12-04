@@ -383,12 +383,26 @@ def check_body(c):
 
     slop = ["in today's fast-paced", "in today's digital", "delve into", "it's important to note",
             "in conclusion", "look no further", "game-changing", "revolutionize",
-            "in the ever-evolving", "unlock the power"]
+            "in the ever-evolving", "unlock the power",
+            # kill-ai-slop tell 14 (AI copywriting voice) and sincerity markers
+            "genuinely", "seamless", "effortless", "game changer", "game-changer",
+            "supercharge", "say goodbye to", "next-level", "blazing fast"]
     hits = [p for p in slop if p in text.lower()]
+    # "isn't X — it's Y" / "not just X, it's Y": the contrast-reveal construction
+    if re.search(r"\b(?:isn['’]t|is not|not just)\b[^.!?]{1,80}?[—–,;:]\s*it['’]s\b", text, re.I):
+        hits.append("\"isn't X — it's Y\" construction")
     if hits:
         record(WARN, "AI-slop phrases", ", ".join(hits))
     else:
         record(PASS, "AI-slop phrases", "none found")
+
+    # Em-dash density: the most recognisable AI-voice tell on this site's old pages.
+    dashes = text.count("\u2014")
+    per_k = dashes * 1000 / max(words, 1)
+    if per_k > 2:
+        record(WARN, "em dashes", f"{dashes} (~{per_k:.1f} per 1,000 words) -- rewrite with a full stop, comma, colon or parentheses")
+    else:
+        record(PASS, "em dashes", f"{dashes}")
 
     m = re.search(r"quick answer", text, re.I)
     if not m:

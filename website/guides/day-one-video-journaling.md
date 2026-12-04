@@ -51,7 +51,7 @@ Day One has 4.8 stars from about 118,000 ratings on the US App Store. That isn't
 
 The difference isn't a missing feature. Day One assumes you came to write, and a video diary assumes you came to talk.
 
-- **Video is free here, and it's the paid part there.** On Day One's free plan you can't attach a single clip. In Video Diary, recording every day costs nothing. Premium adds palettes, fonts, a Face ID lock and iCloud backup. The honest catch: without Premium your videos live only on your device, so if you want them backed up, both apps end up costing roughly the same per year.
+- **Video is free here, and it's the paid part there.** On Day One's free plan you can't attach a single clip. In Video Diary, recording every day costs nothing. Premium adds palettes, fonts, a Face ID lock and iCloud backup. The catch: without Premium your videos live only on your device, so if you want them backed up, both apps end up costing roughly the same per year.
 - **Fewer steps to the record button.** In Day One, a video entry means creating an entry, opening the media options, recording, then returning to a text page that expects you to write something. Video Diary opens on the camera. That gap sounds trivial until you notice it's where daily habits die: every screen between the app icon and REC is a chance to decide "not tonight".
 - **Your days, not your paragraphs.** The home screen is a month calendar with a video thumbnail on every day you recorded. You see the gaps and the streaks, and the diary starts to feel like a place. Day One organises everything around entries, which is right for writing, but a year of clips with a line of text under each reads as a list rather than a year you can see at a glance.
 - **The film at the end.** Recording is the habit; watching it back is the reward. Video Diary's montage maker stitches your days into one movie at whatever clip length you like. Day One has nothing like it, so you'd be exporting clips and cutting them yourself. I wrote up [how to make a memory montage](https://videodiary.io/guides/how-to-make-a-memory-montage) both ways if you want to compare.
@@ -121,6 +121,6 @@ It's one of the better ones. End-to-end encryption is included on every plan, in
 
 ## Start your video diary today
 
-Free on the App Store · Built for iPhone
+Free on the App Store · Built for iPhone and iPad
 
 [Download Video Diary on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=day-one-video-journaling&mt=8)

@@ -92,7 +92,7 @@ A mood log compresses a day into one number. That's its strength: in three month
 
 A minute of video keeps the reason. Your face, your voice and the thing you were stuck on that week carry what a "2 out of 5" throws away. The mood shows you where to look, and the video shows you what was there.
 
-That's also the honest case for keeping it simple. If logging takes more than a minute, you'll skip the days that matter most, because those are the days you least want to do it. I've written more about [using a video diary for self-reflection](https://videodiary.io/guides/video-journaling-for-mental-health), including how to keep it kind rather than another place to judge yourself.
+That's also the case for keeping it simple. If logging takes more than a minute, you'll skip the days that matter most, because those are the days you least want to do it. I've written more about [using a video diary for self-reflection](https://videodiary.io/guides/video-journaling-for-mental-health), including how to keep it kind rather than another place to judge yourself.
 
 ## What about apps that read your mood from your face?
 
@@ -143,6 +143,6 @@ No. A mood log can help you notice patterns and give you something concrete to b
 
 ## Start your video diary today
 
-Free on the App Store · Built for iPhone
+Free on the App Store · Built for iPhone and iPad
 
 [Download Video Diary on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=mood-tracker-video-journal&mt=8)

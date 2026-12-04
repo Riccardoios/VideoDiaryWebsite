@@ -10,13 +10,13 @@ agent:
 generator: scripts/build_agent_files.py
 ---
 
-![Video Diary — video journal app icon](https://videodiary.io/assets/icon-1024.png)
+![Video Diary video journal app icon](https://videodiary.io/assets/icon-1024.png)
 
 # The video diary app that keeps journaling simple.
 
-Open the app, tap record, done. Video Diary is a private video journal for iPhone and iPad — no AI chatbots, no filters, no feed. Just you and your story, one video a day.
+Open the app, tap record, done. Video Diary is a private video journal for iPhone and iPad. There's no AI chatbot, no filter and no feed, only a calendar that fills up with one video a day.
 
-- Start recording in one tap — no setup, no account
+- One tap to start recording, with no setup and no account
 - Private by design: no AI, no hidden sharing, Face ID lock
 - Turn your daily videos into a movie of memories
 
@@ -34,7 +34,7 @@ Built for iPhone and iPad · In 7 languages
 
 ## Journaling with videos. Nothing else.
 
-A daily video journal that looks like a diary, not a social network. Hand-drawn, warm, and entirely yours.
+A daily video journal that looks like a diary, not a social network. It's hand-drawn, and you pick its colors and fonts.
 
 ![Calendar view of the Video Diary app with a daily video journal entry on each day](https://videodiary.io/assets/screenshot-1.png)
 
@@ -54,11 +54,11 @@ A daily video journal that looks like a diary, not a social network. Hand-drawn,
 
 ## How Video Diary works
 
-Three steps. No onboarding maze, no AI assistant asking how you feel — a video journal you'll actually keep.
+Three steps. There's no onboarding to sit through and no AI assistant asking how you feel.
 
 ### Open & record
 
-Launch the app and you're already at the camera. Tap the red REC button, say what's on your mind — a daily prompt helps if you're stuck. Add a mood and an optional note.
+Launch the app and you're already at the camera. Tap the red REC button, say what's on your mind. If you're stuck, the daily prompt on screen gives you a question to answer. Add a mood and an optional note.
 
 ### Relive & reflect
 
@@ -66,16 +66,16 @@ Every entry lands on your calendar, so scrolling back through your months feels 
 
 ### Create your montage
 
-When you want the highlight reel, tap Create Montage. Your daily videos become one beautiful movie of memories — no editing required.
+When you want the highlight reel, tap Create Montage. The app joins your daily videos into one movie, and you don't edit anything.
 
 ## Video journaling guides
 
-Everything you need to start — and keep — a video diary habit.
+How to start a video diary, keep it going, and choose the app to keep it in.
 
 - [How to start a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
-- [Benefits of video journaling](https://videodiary.io/guides/benefits-of-video-journaling): What video captures that written journals can't — and what the research says.
+- [Benefits of video journaling](https://videodiary.io/guides/benefits-of-video-journaling): What video captures that written journals can't, and what the research says.
 - [Best video diary app for iPhone](https://videodiary.io/guides/best-video-diary-app-iphone): What actually matters when choosing a video journal app (and what to avoid).
-- [Best video journaling apps](https://videodiary.io/guides/best-video-journaling-apps): Six apps compared on speed, privacy, clip length and price — including where mine loses.
+- [Best video journaling apps](https://videodiary.io/guides/best-video-journaling-apps): Six apps compared on speed, privacy, clip length and price, including where mine loses.
 - [Journaling apps without AI](https://videodiary.io/guides/journaling-apps-without-ai): Six journaling apps that still keep AI away from your entries, checked one by one.
 - [Apple Journal for video journaling](https://videodiary.io/guides/apple-journal-video-journaling): Where Apple Journal works as a video diary, where it doesn’t, and what to use instead.
 - [Day One for video journaling](https://videodiary.io/guides/day-one-video-journaling): What Day One’s plans allow for video, and when a camera-first diary fits better.
@@ -83,10 +83,10 @@ Everything you need to start — and keep — a video diary habit.
 - [How to back up a video journal](https://videodiary.io/guides/back-up-video-journal): Why your iPhone backup may skip your diary, and how to keep a copy.
 - [1 Second Everyday alternatives](https://videodiary.io/guides/1-second-everyday-alternatives): What 1SE puts behind Pro, six apps that replace it, and who should stay.
 - [One second a day, one movie a year](https://videodiary.io/guides/one-second-a-day-video-journal): How to record a tiny clip every day and turn a year into a film.
-- [30 video journal prompts](https://videodiary.io/guides/video-journal-prompts): Never face a blank camera — prompts for gratitude, growth, and everyday life.
+- [30 video journal prompts](https://videodiary.io/guides/video-journal-prompts): Prompts for gratitude, growth and ordinary days, so you never face a blank camera.
 - [Keeping a private video diary](https://videodiary.io/guides/private-video-diary): Why privacy matters for honest journaling, and how to lock your entries down.
 - [Video journaling for mental health](https://videodiary.io/guides/video-journaling-for-mental-health): Using the camera to process emotions, track moods, and build self-awareness.
-- [How to make a memory montage](https://videodiary.io/guides/how-to-make-a-memory-montage): Turn your daily clips into one movie you'll rewatch forever — automatically.
+- [How to make a memory montage](https://videodiary.io/guides/how-to-make-a-memory-montage): Turn your daily clips into one movie without editing a frame.
 
 ## Frequently asked questions
 
@@ -98,19 +98,19 @@ A video diary is a journal you keep by recording short videos instead of writing
 
 ### What are the benefits of video journaling compared to writing?
 
-Video captures your voice, your face, and the world around you — details text can't hold. It's faster than writing, easier to stick with, and rewatching old entries brings memories back vividly.
+Video captures your voice, your face and the room around you, which text can't hold. It's faster than writing, easier to stick with, and rewatching old entries brings memories back vividly.
 
 [Learn more: benefits of video journaling →](https://videodiary.io/guides/benefits-of-video-journaling)
 
 ### What is the best video diary app for iPhone?
 
-The best app is the one you'll open every day. Video Diary is built for that: one-tap recording, a calendar of entries, mood tracking, and a montage maker — no AI, no feed, no account required.
+The best app is the one you'll open every day. Video Diary is built for that: one-tap recording, a calendar of entries, mood tracking, and a montage maker. No AI, no feed, no account.
 
 [Learn more: choosing a video diary app →](https://videodiary.io/guides/best-video-diary-app-iphone)
 
 ### Can I record one second every day and turn it into a movie?
 
-Yes. Record a short clip each day — one second or one minute — and the montage maker combines your daily videos into a single movie of your memories.
+Yes. Record a short clip each day, one second or one minute, and the montage maker combines your daily videos into a single movie of your memories.
 
 [Learn more: one second a day journaling →](https://videodiary.io/guides/one-second-a-day-video-journal)
 
@@ -122,7 +122,7 @@ Anything on your mind: how the day went, something you're grateful for, a decisi
 
 ### Is my video diary private? Does Video Diary use AI?
 
-Your videos stay yours. There is no AI processing, no hidden sharing, and no social feed — and you can lock the app with Face ID. Private by design.
+Your videos stay yours. There is no AI processing, no hidden sharing and no social feed, and you can lock the app with Face ID.
 
 [Learn more: keeping a private video diary →](https://videodiary.io/guides/private-video-diary)
 
@@ -134,13 +134,13 @@ Talking to the camera works like thinking out loud: it helps process emotions an
 
 ### How do I make a montage from my daily videos?
 
-Open the Gallery tab and tap Create Montage. Video Diary automatically combines your entries into one beautiful movie — no editing skills needed.
+Open the Gallery tab and tap Create Montage. Video Diary automatically combines your entries into one movie. You don't need to edit anything.
 
 [Learn more: how to make a memory montage →](https://videodiary.io/guides/how-to-make-a-memory-montage)
 
 ### Is Video Diary free?
 
-Yes — free to download and free for daily video journaling. An optional Premium subscription adds exclusive color palettes, unique fonts, Face ID lock, and iCloud backup.
+Yes. It's free to download and free for daily video journaling. An optional Premium subscription adds exclusive color palettes, unique fonts, Face ID lock, and iCloud backup.
 
 [Get Video Diary free on the App Store →](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8)
 
@@ -152,6 +152,6 @@ Video Diary runs on iPhone (iOS 17.6 or later) and iPad. It's available in Engli
 
 ## Your life, one video at a time.
 
-Future you will want to see today. Start your video diary now — it takes one tap, and it's free.
+Future you will want to see today. Start your video diary now: it takes one tap, and it's free.
 
 [Download Video Diary on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8)

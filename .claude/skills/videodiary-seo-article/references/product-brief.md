@@ -76,7 +76,7 @@ The honest framing across all of them: these are good apps that solve adjacent p
 
 ## Voice
 
-Warm, plain, unhurried. Short declarative sentences. Concrete over abstract. Opinions stated as opinions. No hype adjectives, no exclamation marks, no "revolutionary" or "seamless" or "game-changing".
+Warm, plain, unhurried. Short declarative sentences. Concrete over abstract. Opinions stated as opinions. No hype adjectives, no exclamation marks, no "revolutionary" or "seamless" or "game-changing". No em dashes in published copy (the site was de-slopped in December 2026, going from 219 lines with em dashes to 0 in body text), and no sincerity markers like "genuinely" or "honestly".
 
 Sample from the live site, for calibration:
 

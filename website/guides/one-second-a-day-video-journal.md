@@ -14,19 +14,19 @@ generator: scripts/build_agent_files.py
 
 By [Riccardo Carlotto](https://videodiary.io/about) · Updated November 2026
 
-Record one second of video every day for a year, stitch the clips together, and you get a six-minute film of your life that will hit you harder than any photo album. The "one second a day" idea became famous through a TED talk and the 1 Second Everyday app — and it works. Here's how to do it, why it works, and how to avoid the trap that makes most people quit by March.
+Record one second of video every day for a year, stitch the clips together, and you get a six-minute film of your life that will hit you harder than any photo album. The "one second a day" idea became famous through a TED talk and the 1 Second Everyday app, and it works. Here's how to do it, why it works, and how to avoid the trap that makes most people quit by March.
 
 ## Why one second is enough
 
-The magic isn't in the length of the clips — it's in the density of the memories. Each second is a hook that pulls the entire day back: where you were, who you were with, what you were worried about. A year of them, watched back to back, compresses twelve months into an emotional gut-punch of a film. And because the daily cost is nearly zero, the habit survives busy weeks that would kill any other journaling practice.
+What makes it work is the density of the memories, not the length of the clips. Each second is a hook that pulls the entire day back: where you were, who you were with, what you were worried about. A year of them, watched back to back, compresses twelve months into an emotional gut-punch of a film. And because the daily cost is nearly zero, the habit survives busy weeks that would kill any other journaling practice.
 
 ## Step 1: Record one tiny clip a day
 
-Film whatever defines the day: the rain on your commute, your kid's breakfast negotiation, the empty office at 7pm. You don't need to appear in it, and you don't need it to be interesting. *Ordinary is the point* — ordinary is what you'll forget, and what you'll want back.
+Film whatever defines the day: the rain on your commute, your kid's breakfast negotiation, the empty office at 7pm. You don't need to appear in it, and you don't need it to be interesting. *Ordinary is the point*: ordinary is what you'll forget, and what you'll want back.
 
-## Step 2: Make it effortless
+## Step 2: Take the friction out
 
-The habit lives or dies on friction. Use an app that opens straight to the camera and set one reminder at a natural moment (dinner works well — most days have found their story by then). If you miss a day, film the morning after and move on. Streak guilt kills more journals than laziness does.
+The habit lives or dies on friction. Use an app that opens straight to the camera and set one reminder at a natural moment (dinner works well, since most days have found their story by then). If you miss a day, film the morning after and move on. Streak guilt kills more journals than laziness does.
 
 ## Step 3: Don't chase perfect days
 
@@ -40,9 +40,9 @@ Once a month, scroll back through your calendar. It keeps motivation alive (a fi
 
 At the end of the month or year, combine your clips into a single film. This used to mean an evening in a video editor; modern diary apps do it in one tap. Full walkthrough here: [how to make a memory montage](https://videodiary.io/guides/how-to-make-a-memory-montage).
 
-## One second — or a little more?
+## One second, or a little more?
 
-Strict one-second clips make tight, rhythmic films. But there's a case for looser rules: sometimes the moment needs five seconds, or you want to say a sentence to the camera. Apps that force exactly one second make the choice for you. Apps that let clips be any length let your journal grow into something richer — daily thoughts some days, silent moments others. (That's also a gateway into full [video journaling](https://videodiary.io/guides/how-to-start-a-video-diary).) If you're weighing 1 Second Everyday against the looser alternatives, I compare them directly in the [best video journaling apps roundup](https://videodiary.io/guides/best-video-journaling-apps). And if you're already on 1SE and weighing a move, here are the [1 Second Everyday alternatives worth switching to](https://videodiary.io/guides/1-second-everyday-alternatives).
+Strict one-second clips make tight, rhythmic films. But there's a case for looser rules: sometimes the moment needs five seconds, or you want to say a sentence to the camera. Apps that force exactly one second make the choice for you. Apps that let clips be any length let your journal grow into something richer: daily thoughts some days, silent moments others. (That's also a gateway into full [video journaling](https://videodiary.io/guides/how-to-start-a-video-diary).) If you're weighing 1 Second Everyday against the looser alternatives, I compare them directly in the [best video journaling apps roundup](https://videodiary.io/guides/best-video-journaling-apps). And if you're already on 1SE and weighing a move, here are the [1 Second Everyday alternatives worth switching to](https://videodiary.io/guides/1-second-everyday-alternatives).
 
 ## How long is a one-second-a-day video after a year?
 
@@ -58,26 +58,26 @@ Yes, you can do one second a day for free on iPhone. Video Diary lets you record
 
 ## Doing one-second-a-day with Video Diary
 
-Video Diary handles this workflow natively — without locking you into the one-second constraint:
+Video Diary handles this workflow without locking you into the one-second constraint:
 
 - **Open → record instantly:** the daily clip costs you five seconds of effort, total.
 - **Any clip length:** one second on autopilot days, a full thought when you need it. Multiple videos per day if the day earns it.
-- **Calendar view** shows each day's thumbnail — your month fills up like a sticker chart.
+- **Calendar view** shows each day's thumbnail, so your month fills up like a sticker chart.
 - **Custom reminders** nudge you at your chosen moment.
-- **One-tap montage:** Create Montage combines your daily clips into a single movie of memories — your year, in minutes.
+- **One-tap montage:** Create Montage combines your daily clips into a single movie of memories, your year in a few minutes.
 
-[Download Video Diary free](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8) and film your first second today. Day 365 arrives either way — the only question is whether you'll have the movie.
+[Download Video Diary free](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8) and film your first second today. Day 365 arrives either way. The only question is whether you'll have the movie.
 
 ![Calendar of daily one-second video clips in the Video Diary journaling app](https://videodiary.io/assets/screenshot-1.png)
 
 ## Keep reading
 
-- [How to make a memory montage](https://videodiary.io/guides/how-to-make-a-memory-montage): Turn your daily clips into one movie you'll rewatch forever — automatically.
+- [How to make a memory montage](https://videodiary.io/guides/how-to-make-a-memory-montage): Turn your daily clips into one movie without editing a frame.
 - [How to start a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
-- [30 video journal prompts](https://videodiary.io/guides/video-journal-prompts): Never face a blank camera — prompts for gratitude, growth, and everyday life.
+- [30 video journal prompts](https://videodiary.io/guides/video-journal-prompts): Prompts for gratitude, growth and ordinary days, so you never face a blank camera.
 
 ## Start your video diary today
 
-Free on the App Store · Built for iPhone
+Free on the App Store · Built for iPhone and iPad
 
 [Download Video Diary on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8)

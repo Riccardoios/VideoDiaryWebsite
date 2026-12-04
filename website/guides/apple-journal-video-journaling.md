@@ -42,7 +42,7 @@ Apple Journal details are from Apple's support documentation ([backing up and ex
 I'll start here because it's the part that's easy to skip if you've built a competitor, and it's most of the reason Journal is the right answer for a lot of people.
 
 - **It costs nothing and you already have it.** No download, no account, no paywall on anything. That removes the single biggest reason people never start.
-- **It knows about your day before you do.** Journal's suggestions pull in the photos you took at a place, a workout you logged, the music you listened to, and offer them as a starting point. For a written journal that's a genuinely useful nudge, and no third-party app can reach that data the same way.
+- **It knows about your day before you do.** Journal's suggestions pull in the photos you took at a place, a workout you logged, the music you listened to, and offer them as a starting point. For a written journal that's a useful nudge, and no third-party app can reach that data the same way.
 - **It's the better writing tool.** Long reflective entries, formatting, multiple journals for different parts of your life since iOS 26, and full-text search over what you wrote. If you want to find the entry where you described the job interview, Journal finds it. Video Diary can't, because nothing transcribes what you say.
 - **It's getting better every year.** iOS 27 added daily or weekly streak settings, timestamps on entries, a visible iCloud sync status, and higher attachment limits.
 
@@ -120,6 +120,6 @@ Reasonably. You can lock it with Face ID or your passcode, and entries synced to
 
 ## Start your video diary today
 
-Free on the App Store · Built for iPhone
+Free on the App Store · Built for iPhone and iPad
 
 [Download Video Diary on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=apple-journal-video-journaling&mt=8)

@@ -1,6 +1,6 @@
 ---
 title: "30 Video Journal Prompts for Your Video Diary"
-description: "Thirty prompts for daily reflection, gratitude, and growth — so you never face a blank camera in your video diary."
+description: "Thirty prompts for daily reflection, gratitude, and growth, so you never face a blank camera in your video diary."
 url: "https://videodiary.io/guides/video-journal-prompts"
 agent:
   instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
@@ -14,13 +14,13 @@ generator: scripts/build_agent_files.py
 
 By [Riccardo Carlotto](https://videodiary.io/about) · Updated November 2026
 
-The hardest moment in video journaling isn't finding time — it's the first three seconds after you hit record, when your mind goes conspicuously blank. Prompts fix that. Answer one question per entry and you'll never open with "so… today was a day." Here are thirty, grouped by what you need from tonight's entry.
+The hardest moment in video journaling comes in the first three seconds after you hit record, when your mind goes conspicuously blank. Prompts fix that. Answer one question per entry and you'll never open with "so… today was a day." Here are thirty, grouped by what you need from tonight's entry.
 
 ## What are good daily reflection prompts?
 
 1. What made today different from yesterday?
 2. What's the one moment from today you'd keep?
-3. What drained you today — and what gave energy back?
+3. What drained you today, and what gave energy back?
 4. What did you almost not notice today?
 5. If today had a title, what would it be?
 6. What's still unresolved as you go to bed?
@@ -28,7 +28,7 @@ The hardest moment in video journaling isn't finding time — it's the first thr
 ## Gratitude prompts
 
 1. What brings you comfort today?
-2. Who made your day slightly better — and do they know?
+2. Who made your day slightly better, and do they know?
 3. What's something ordinary you'd miss if it vanished?
 4. What did your past self do that today-you is thankful for?
 5. What's working in your life right now?
@@ -44,7 +44,7 @@ The hardest moment in video journaling isn't finding time — it's the first thr
 
 ## Memory-keeping prompts
 
-1. Describe your current everyday routine — the stuff that feels too boring to record.
+1. Describe your current everyday routine, the stuff that feels too boring to record.
 2. Show the room you're in and say what happens here.
 3. What does this season of your life smell, sound, and feel like?
 4. Tell the story of your week like you're catching up an old friend.
@@ -61,12 +61,12 @@ The hardest moment in video journaling isn't finding time — it's the first thr
 
 1. Rate your day 1–10 and defend the score like a critic.
 2. What's your current tiny obsession?
-3. Predict something about next month — check back later.
+3. Predict something about next month, then check back later.
 4. Re-introduce yourself to your future self in 30 seconds.
 
 ## How do you use video journal prompts well?
 
-Use video journal prompts as a starting line, not a script. One prompt per entry — don't run through five like a questionnaire. Answer for 30 seconds to 2 minutes, unscripted, single take. If a prompt bores you, skip it; boredom is information. And on days when something obviously happened, forget the prompt entirely and just tell the story. (New to the habit? Start with our guide on [how to start a video diary](https://videodiary.io/guides/how-to-start-a-video-diary).)
+Use video journal prompts as a starting line, not a script. One prompt per entry. Don't run through five like a questionnaire. Answer for 30 seconds to 2 minutes, unscripted, single take. If a prompt bores you, skip it; boredom is information. And on days when something obviously happened, forget the prompt entirely and just tell the story. (New to the habit? Start with our guide on [how to start a video diary](https://videodiary.io/guides/how-to-start-a-video-diary).)
 
 ## What should I talk about in a video diary?
 
@@ -90,7 +90,7 @@ If a prompt doesn't fit today, skip it and pick another, or ignore prompts entir
 
 ## Prompts, built into Video Diary
 
-Video Diary puts a fresh reflection prompt right on the record screen every day — questions like *"What brings you comfort today?"* sit under the REC button, so the blank-camera problem never happens. Answer it, tag your mood, add an optional note, done. Prefer your own questions? Ignore the prompt and just talk — the app never forces a format.
+Video Diary puts a fresh reflection prompt right on the record screen every day. Questions like *"What brings you comfort today?"* sit under the REC button, so the blank-camera problem never happens. Answer it, tag your mood, add an optional note, done. Prefer your own questions? Ignore the prompt and talk; the app never forces a format.
 
 [Get Video Diary free on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8) and let tonight's prompt pick itself.
 
@@ -104,6 +104,6 @@ Video Diary puts a fresh reflection prompt right on the record screen every day 
 
 ## Start your video diary today
 
-Free on the App Store · Built for iPhone
+Free on the App Store · Built for iPhone and iPad
 
 [Download Video Diary on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8)

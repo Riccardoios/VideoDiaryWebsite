@@ -46,7 +46,7 @@ A year of daily video takes more storage than people expect, and that number dec
 | 1 minute | 22 to 33 GB | No |
 | 3 minutes | 66 to 99 GB | No |
 
-So for anyone talking for a minute a day, a cloud backup means paying for iCloud+ as well as the app's backup feature. In the US, [Apple charges](https://support.apple.com/en-us/108047) $0.99 a month for 50 GB, $2.99 for 200 GB and $9.99 for 2 TB. A minute a day fits in 50 GB for about a year and a half, and in 200 GB for several years. This is the honest cost of keeping a diary as video. You get faces and voices, and you pay for them in gigabytes.
+So for anyone talking for a minute a day, a cloud backup means paying for iCloud+ as well as the app's backup feature. In the US, [Apple charges](https://support.apple.com/en-us/108047) $0.99 a month for 50 GB, $2.99 for 200 GB and $9.99 for 2 TB. A minute a day fits in 50 GB for about a year and a half, and in 200 GB for several years. This is the cost of keeping a diary as video. You get faces and voices, and you pay for them in gigabytes.
 
 ## A backup routine for a video journal
 
@@ -132,6 +132,6 @@ Whatever wasn't copied off the phone is gone. If your app had its own cloud back
 
 ## Start your video diary today
 
-Free on the App Store · Built for iPhone
+Free on the App Store · Built for iPhone and iPad
 
 [Download Video Diary on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=back-up-video-journal&mt=8)

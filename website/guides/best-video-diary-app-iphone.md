@@ -1,6 +1,6 @@
 ---
 title: "Best Video Diary App for iPhone: What Actually Matters"
-description: "How to choose a video diary app for iPhone: recording speed, privacy, organization, and montages — plus why simpler beats feature-packed."
+description: "How to choose a video diary app for iPhone: recording speed, privacy, organization, and montages, plus why simpler beats feature-packed."
 url: "https://videodiary.io/guides/best-video-diary-app-iphone"
 agent:
   instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
@@ -14,9 +14,9 @@ generator: scripts/build_agent_files.py
 
 By [Riccardo Carlotto](https://videodiary.io/about) · Updated November 2026
 
-Search the App Store for a video diary app and you'll find everything from social video platforms in disguise to journal apps that want to transcribe your feelings with AI. Most reviews just list ten apps and call it a day. This guide does something more useful: it tells you what actually determines whether a video journal app works — so you can judge any app, including ours.
+Search the App Store for a video diary app and you'll find everything from social video platforms in disguise to journal apps that want to transcribe your feelings with AI. Most reviews just list ten apps and call it a day. This guide does something more useful: it tells you what decides whether a video journal app works, so you can judge any app, including ours.
 
-## The five things that actually matter
+## The five things that matter
 
 ### 1. Time from open to recording
 
@@ -24,7 +24,7 @@ This is the single best predictor of whether you'll still be journaling in three
 
 ### 2. Privacy you can verify
 
-You will not be honest with a camera you don't trust. Look for: videos stored on your device (or your own iCloud), no AI processing of your entries, no social features, and a biometric lock. If the app's business model involves your content being seen, analyzed, or "enhanced," it's not a diary — it's a platform. Our guide to [keeping a private video diary](https://videodiary.io/guides/private-video-diary) goes deeper.
+You will not be honest with a camera you don't trust. Look for: videos stored on your device (or your own iCloud), no AI processing of your entries, no social features, and a biometric lock. If the app's business model involves your content being seen, analyzed, or "enhanced," it's a platform, not a diary. Our guide to [keeping a private video diary](https://videodiary.io/guides/private-video-diary) goes deeper.
 
 ### 3. Organization that shows you your life
 
@@ -32,15 +32,15 @@ A camera roll full of selfie videos is not a journal. The difference is structur
 
 ### 4. A payoff: the montage
 
-Recording is the habit; rewatching is the reward. Apps that can automatically combine your daily clips into one movie give you a reason to keep going — a film of your year, made from ninety-second honest moments. (Here's [how memory montages work](https://videodiary.io/guides/how-to-make-a-memory-montage).)
+Recording is the habit; rewatching is the reward. Apps that can automatically combine your daily clips into one movie give you a reason to keep going: a film of your year, made from ninety-second entries. (Here's [how memory montages work](https://videodiary.io/guides/how-to-make-a-memory-montage).)
 
 ### 5. A price that respects a personal habit
 
-A journal should be free to keep. Paying for genuinely premium extras — themes, backup, biometric lock — is fair. Paying a subscription just to record today's entry is not.
+A journal should be free to keep. Paying for premium extras like themes, backup or a biometric lock is fair. Paying a subscription just to record today's entry is not.
 
 ## What about the popular options?
 
-**1 Second Everyday** pioneered the daily-clip montage and does it well, but it's built around the one-second constraint — great for highlight reels, limiting for actual journaling. **Day One** is a superb *written* journal with video attachments bolted on; video is not its native language. **AI journal apps** transcribe and summarize your entries in the cloud — if that appeals to you, fine, but understand your most private thoughts are being processed by someone else's models. A dedicated, private, video-first diary sits in the gap all of these leave open. I put six of them head to head — prices, platforms, and which one wins for which person — in the [roundup of the best video journaling apps](https://videodiary.io/guides/best-video-journaling-apps).
+**1 Second Everyday** pioneered the daily-clip montage and does it well, but it's built around the one-second constraint: great for highlight reels, limiting for journaling. **Day One** is a superb *written* journal with video attachments bolted on; video is not its native language. **AI journal apps** transcribe and summarize your entries in the cloud. If that appeals to you, fine, but understand your most private thoughts are being processed by someone else's models. A dedicated, private, video-first diary sits in the gap all of these leave open. I put six of them head to head (prices, platforms, and which one wins for which person) in the [roundup of the best video journaling apps](https://videodiary.io/guides/best-video-journaling-apps).
 
 ## Is there a free video diary app for iPhone?
 
@@ -61,7 +61,7 @@ We built Video Diary to score perfectly on exactly these five criteria:
 - **Open → recording in one tap.** No account, no onboarding, no feed. The app opens ready to record.
 - **Private by design.** No AI, no hidden sharing, optional Face ID lock. Your videos stay yours.
 - **Calendar-first organization** with mood tracking, notes, and an Insight view for patterns.
-- **Built-in montage maker** that combines your daily videos into one movie — any clip length, not just one second.
+- **Built-in montage maker** that combines your daily videos into one movie, at any clip length rather than one second.
 - **Free for daily journaling.** Premium (palettes, fonts, Face ID, iCloud backup) is optional and supports development.
 
 It holds a 4.5★ rating on the App Store, and it does one thing well: video journaling. [Try Video Diary free](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8) and see if it earns the spot on your home screen.
@@ -74,10 +74,10 @@ It holds a 4.5★ rating on the App Store, and it does one thing well: video jou
 
 - [How to start a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
 - [Keeping a private video diary](https://videodiary.io/guides/private-video-diary): Why privacy matters for honest journaling, and how to lock your entries down.
-- [How to make a memory montage](https://videodiary.io/guides/how-to-make-a-memory-montage): Turn your daily clips into one movie you'll rewatch forever — automatically.
+- [How to make a memory montage](https://videodiary.io/guides/how-to-make-a-memory-montage): Turn your daily clips into one movie without editing a frame.
 
 ## Start your video diary today
 
-Free on the App Store · Built for iPhone
+Free on the App Store · Built for iPhone and iPad
 
 [Download Video Diary on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8)
