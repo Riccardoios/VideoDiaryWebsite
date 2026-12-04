@@ -4,6 +4,8 @@
 
 videodiary.io is the website of Video Diary, an independent iOS app by Riccardo Carlotto. Every page below links to its Markdown copy; the same Markdown is returned for any page URL requested with `Accept: text/markdown`.
 
+To search the whole site instead of reading page by page, send GET https://videodiary.io/.well-known/search?q={query} (results come back as Markdown).
+
 ## Main pages
 
 - [Video Diary: Simple, Private Video Journal App for iPhone](https://videodiary.io/index.md): Video Diary is the simplest video journaling app for iPhone. Record a video a day, track your mood, and turn clips into a movie of memories. No AI, private.

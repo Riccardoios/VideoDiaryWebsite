@@ -31,6 +31,15 @@ ORIGIN = "https://videodiary.io"
 GENERATOR = "scripts/build_agent_files.py"
 APP_STORE_URL = "https://apps.apple.com/us/app/video-diary/id1606008204"
 
+# Cloudflare "Search for Agents" (AI Search) serves this endpoint for the zone.
+# Same wording Cloudflare injects into the HTML <meta name="agent:*"> tags, so
+# agents reading the Markdown copy discover it too.
+SEARCH_ENDPOINT = f"{ORIGIN}/.well-known/search?q={{query}}"
+SEARCH_INSTRUCTIONS = ("Use this search API to find relevant content across this site with keywords "
+                       "or natural-language queries, instead of crawling individual pages. "
+                       "Results are returned in Markdown.")
+SEARCH_DOCS = "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link",
         "meta", "source", "track", "wbr"}
 SKIP = {"script", "style", "svg", "noscript", "template", "button", "form",
@@ -361,6 +370,11 @@ def page_markdown(html: str, url: str) -> tuple[str, dict[str, str]]:
         f"title: {yaml_str(info['title'])}",
         f"description: {yaml_str(info['description'])}",
         f"url: {yaml_str(canonical)}",
+        "agent:",
+        f"  instructions: {yaml_str(SEARCH_INSTRUCTIONS)}",
+        f"  endpoint: {yaml_str(SEARCH_ENDPOINT)}",
+        '  method: "GET"',
+        f"  documentation: {yaml_str(SEARCH_DOCS)}",
         f"generator: {GENERATOR}",
         "---",
     ])
@@ -406,6 +420,9 @@ def llms_txt(pages: list[dict[str, str]]) -> str:
         "videodiary.io is the website of Video Diary, an independent iOS app by Riccardo Carlotto. "
         "Every page below links to its Markdown copy; the same Markdown is returned for any page URL "
         "requested with `Accept: text/markdown`.",
+        "",
+        f"To search the whole site instead of reading page by page, send GET {SEARCH_ENDPOINT} "
+        "(results come back as Markdown).",
         "",
         "## Main pages",
         "",

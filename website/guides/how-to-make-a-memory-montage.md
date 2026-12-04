@@ -2,6 +2,11 @@
 title: "How to Make a Memory Montage from Your Daily Videos"
 description: "Turn everyday clips into one movie of memories: what to record, how to stay consistent, and how to auto-combine your videos into a montage."
 url: "https://videodiary.io/guides/how-to-make-a-memory-montage"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://videodiary.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 generator: scripts/build_agent_files.py
 ---
 

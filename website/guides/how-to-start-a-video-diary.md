@@ -2,6 +2,11 @@
 title: "How to Start a Video Diary in 2026 (Beginner's Guide)"
 description: "A simple, realistic routine for starting a video diary: when to record, what to say, how long entries should be, and how to make the habit stick."
 url: "https://videodiary.io/guides/how-to-start-a-video-diary"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://videodiary.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 generator: scripts/build_agent_files.py
 ---
 

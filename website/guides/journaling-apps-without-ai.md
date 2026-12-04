@@ -2,6 +2,11 @@
 title: "Journaling Apps Without AI: 6 That Still Qualify"
 description: "Day One moved AI into its Gold tier this year. Six journaling apps that still keep AI away from your entries — checked app by app, with what each one costs."
 url: "https://videodiary.io/guides/journaling-apps-without-ai"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://videodiary.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 generator: scripts/build_agent_files.py
 ---
 

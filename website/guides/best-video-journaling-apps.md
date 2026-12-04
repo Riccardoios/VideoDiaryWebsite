@@ -2,6 +2,11 @@
 title: "Best Video Journaling Apps in 2026 (Tested on iPhone)"
 description: "Six video journaling apps compared on speed, privacy, clip length, and price — by the developer of one of them, including where the others win."
 url: "https://videodiary.io/guides/best-video-journaling-apps"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://videodiary.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 generator: scripts/build_agent_files.py
 ---
 

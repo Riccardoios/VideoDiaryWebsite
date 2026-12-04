@@ -2,6 +2,11 @@
 title: "7 Benefits of Video Journaling (vs Written Journaling)"
 description: "Why journaling on camera captures more than a notebook ever could: memory, emotion, self-awareness, and a habit that's easier to keep."
 url: "https://videodiary.io/guides/benefits-of-video-journaling"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://videodiary.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 generator: scripts/build_agent_files.py
 ---
 

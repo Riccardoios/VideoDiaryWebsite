@@ -2,6 +2,11 @@
 title: "How to Back Up a Video Journal on iPhone"
 description: "Your iPhone backup may not include your video journal. How to check, what a year of clips weighs, and a backup routine that keeps the copies private."
 url: "https://videodiary.io/guides/back-up-video-journal"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://videodiary.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 generator: scripts/build_agent_files.py
 ---
 

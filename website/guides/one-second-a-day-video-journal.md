@@ -2,6 +2,11 @@
 title: "One Second a Day: Record a Video Every Day, Get a Movie"
 description: "How to keep a one-second-a-day video journal: a tiny daily habit that turns an ordinary year into a movie of memories."
 url: "https://videodiary.io/guides/one-second-a-day-video-journal"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://videodiary.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 generator: scripts/build_agent_files.py
 ---
 

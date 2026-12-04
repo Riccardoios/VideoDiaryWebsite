@@ -2,6 +2,11 @@
 title: "1 Second Everyday Alternatives: 6 Apps Worth Trying"
 description: "Six 1 Second Everyday alternatives compared on price, clip length, watermarks and privacy — with the parts of 1SE that are behind Pro, and who should stay."
 url: "https://videodiary.io/guides/1-second-everyday-alternatives"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://videodiary.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 generator: scripts/build_agent_files.py
 ---
 

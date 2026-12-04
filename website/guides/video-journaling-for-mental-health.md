@@ -2,6 +2,11 @@
 title: "Video Journaling for Mental Health & Self-Reflection"
 description: "How talking to the camera helps you process emotions, track your mood, and build self-awareness — plus tips to journal safely and kindly."
 url: "https://videodiary.io/guides/video-journaling-for-mental-health"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://videodiary.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 generator: scripts/build_agent_files.py
 ---
 

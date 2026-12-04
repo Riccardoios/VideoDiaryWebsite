@@ -2,6 +2,11 @@
 title: "Apple Journal for Video Journaling: Where It Falls Short"
 description: "Apple Journal can hold videos, but it is a written journal first. Where it works for a video diary, where it doesn't, and what to use if you'd rather talk."
 url: "https://videodiary.io/guides/apple-journal-video-journaling"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://videodiary.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 generator: scripts/build_agent_files.py
 ---
 

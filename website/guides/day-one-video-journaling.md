@@ -2,6 +2,11 @@
 title: "Day One for Video Journaling: What Works, What Doesn't"
 description: "Day One can hold video, but only on a paid plan, and it was built for writing. Where it works as a video journal, where it doesn't, and who should stay on it."
 url: "https://videodiary.io/guides/day-one-video-journaling"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://videodiary.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 generator: scripts/build_agent_files.py
 ---
 

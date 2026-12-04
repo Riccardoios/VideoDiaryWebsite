@@ -2,6 +2,11 @@
 title: "Video Journaling Guides — Video Diary"
 description: "Guides to starting and keeping a video diary: how to begin, prompts to use, privacy tips, one-second-a-day journaling, montages, and more."
 url: "https://videodiary.io/guides/"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://videodiary.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 generator: scripts/build_agent_files.py
 ---
 

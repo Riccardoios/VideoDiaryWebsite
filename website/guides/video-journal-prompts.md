@@ -2,6 +2,11 @@
 title: "30 Video Journal Prompts for Your Video Diary"
 description: "Thirty prompts for daily reflection, gratitude, and growth — so you never face a blank camera in your video diary."
 url: "https://videodiary.io/guides/video-journal-prompts"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://videodiary.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 generator: scripts/build_agent_files.py
 ---
 

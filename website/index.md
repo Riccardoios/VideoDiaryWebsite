@@ -2,6 +2,11 @@
 title: "Video Diary: Simple, Private Video Journal App for iPhone"
 description: "Video Diary is the simplest video journaling app for iPhone. Record a video a day, track your mood, and turn clips into a movie of memories. No AI, private."
 url: "https://videodiary.io/"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://videodiary.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 generator: scripts/build_agent_files.py
 ---
 

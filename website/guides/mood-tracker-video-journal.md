@@ -2,6 +2,11 @@
 title: "Mood Tracker With Video Journal: 5 Apps Compared"
 description: "Most mood trackers take a photo or a voice memo, not a video. Five iPhone apps that pair a mood log with real video entries, what each costs and who each suits."
 url: "https://videodiary.io/guides/mood-tracker-video-journal"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://videodiary.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 generator: scripts/build_agent_files.py
 ---
 

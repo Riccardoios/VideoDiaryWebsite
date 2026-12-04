@@ -2,6 +2,11 @@
 title: "About Video Diary and Riccardo Carlotto"
 description: "Video Diary is made by one person, Riccardo Carlotto, an independent iOS developer. Who builds the app, why it has no AI, and how to get in touch."
 url: "https://videodiary.io/about"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://videodiary.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 generator: scripts/build_agent_files.py
 ---
 
