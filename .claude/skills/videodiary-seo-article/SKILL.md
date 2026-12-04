@@ -11,7 +11,7 @@ Video Diary makes money when someone taps the App Store link. Content is the che
 
 The trap to avoid is writing "helpful, educational" posts and calling it marketing. Those pages get impressions and no clicks — Google answers the question in the SERP, an AI assistant reads out the answer, and nobody visits. A page can rank and be commercially worthless.
 
-So the job here is: find a query with buying intent → research it honestly → write something genuinely better than the listicle farms → structure it so both Google and AI assistants can cite it → ship it into the repo with the CTA tracked so its downloads can be attributed.
+So the job here is: find a query with buying intent → research it honestly → write something genuinely better than the listicle farms → structure it so both Google and AI assistants can cite it → de-slop it with the `kill-ai-slop` skill → only then ship it into the repo with the CTA tracked so its downloads can be attributed.
 
 Work through the phases below in order. Don't skip Phase 1 — writing the wrong article well is the main failure mode.
 
@@ -78,11 +78,11 @@ Outline before drafting. Every H2 should be phrased close to how a person would 
 
 **Apply persuasion, don't fake it.** Read `references/persuasion.md`. The short version: the reader's real fear is not "is this app good", it's "will I actually keep this up" and "will I lose these years". Write to that. Use concrete specifics over superlatives, identity over feature lists, and one contextual CTA at the point of peak conviction plus one at the end. Never fabricate urgency, scarcity, review counts, or statistics.
 
-**Avoid the AI-slop tells** — they cost rankings now that everyone recognizes them: no filler openers, no "delve", no three-item lists where two items are padding, no section that restates the previous section, no uniform sentence length, no conclusion that summarizes what was just said. Cut any sentence that would survive deletion. Em dashes are the loudest tell on this site: use a full stop, comma, colon or parentheses instead, and keep them out of headings, cards and captions entirely. No "isn't X — it's Y" reveals, no "genuinely"/"honestly"/"truly" as sincerity markers, no "beautiful", "magic", "effortless" or "forever". `scripts/check_article.py` warns on these; if the `kill-ai-slop` skill is installed, also run `node ~/.claude/skills/kill-ai-slop/scripts/scan.mjs website --exclude=.md` before publishing and fix or pin (`deslop-ignore-next-line <id>`) every hit on the new page.
+**Avoid the AI-slop tells** — they cost rankings now that everyone recognizes them: no filler openers, no "delve", no three-item lists where two items are padding, no section that restates the previous section, no uniform sentence length, no conclusion that summarizes what was just said. Cut any sentence that would survive deletion. Em dashes are the loudest tell on this site: use a full stop, comma, colon or parentheses instead, and keep them out of headings, cards and captions entirely. No "isn't X — it's Y" reveals, no "genuinely"/"honestly"/"truly" as sincerity markers, no "beautiful", "magic", "effortless" or "forever". Writing clean now keeps Phase 6, the de-slop gate, short.
 
 Length follows the query: most roundups and comparisons land between 1,200 and 2,000 words. Don't pad to a target.
 
-## Phase 5 — Publish
+## Phase 5 — Build the page
 
 **Mirror the repo, don't invent a format.** Open the most recently modified file in `website/guides/` and copy its exact structure: doctype, head tags, header/nav, breadcrumbs, `<article class="guide">`, related aside, download band, footer. Every guide is a full standalone page — there are no partials, so the header and footer are copied verbatim into the new file.
 
@@ -102,9 +102,30 @@ python3 .claude/skills/videodiary-seo-article/scripts/check_article.py website/g
 
 `--site` adds the wiring checks; without it only the page itself is linted.
 
-It checks the mechanical things — tag lengths, JSON-LD validity, tracked CTA, link counts, alt text — so review time goes to the writing instead. Fix anything it flags before handing the page over.
+It checks the mechanical things — tag lengths, JSON-LD validity, tracked CTA, link counts, alt text — so review time goes to the writing instead. Fix anything it flags before moving on.
 
-Last, regenerate the agent files, after the sitemap entry exists (they're built from `sitemap.xml`):
+## Phase 6 — De-slop gate (required before publishing)
+
+Nothing is published until this phase passes. Not for a short article, not for a refresh, not when the user is in a hurry. The site was cleaned to zero `kill-ai-slop` hits in December 2026, so every hit the scanner finds now came in with the new work.
+
+**Use the `kill-ai-slop` skill.** It is installed globally at `~/.claude/skills/kill-ai-slop/` (source: https://github.com/yetone/kill-ai-slop). Load it and follow its workflow on the new page **and on every existing page you edited for the wiring** (homepage grid, guides index, footers, the inbound body link). If the skill is missing, say so and ask the user to install it before continuing. Don't skip the gate and don't publish without it.
+
+1. **Scan** from the repo root. The `.md` copies are generated from the HTML, so leave them out:
+   ```bash
+   node ~/.claude/skills/kill-ai-slop/scripts/scan.mjs website --exclude=.md
+   ```
+2. **Triage** every hit as slop or deliberate, using the skill's `references/taxonomy.md` and `references/detection.md`. The known deliberate cases are already pinned site-wide: the © sign, link underlines, the one `.app-callout` per guide, round portraits and step numbers. A new deliberate case gets an id-scoped pin with its reason, e.g. `<!-- deslop-ignore-next-line 23: "Pro" is a product tier name -->`. Never pin a whole file.
+3. **Fix** following the skill's `references/fixes.md`. On an article the hits are almost always copy (tell 14, AI copywriting voice). Keep the meaning and the facts, and make the sentence more specific rather than just deleting it. The article is your own draft, so fix it directly. On existing pages you edited for wiring, only change the lines you added.
+4. **Read the article once more, top to bottom**, for the tells a regex can't see: em dashes (aim for none in body copy, and never in headings, cards or captions), "isn't X — it's Y" reveals, "not just X, it's Y", padded lists of three, sincerity markers ("genuinely", "honestly", "truly"), vague intensifiers ("beautiful", "magic", "effortless", "forever", "powerful"), and a closing paragraph that restates the article.
+5. **Re-run** the scanner and the linter. The gate passes when both of these hold:
+   - the scanner reports no unpinned hits on any page you touched
+   - `check_article.py` shows no FAIL and no "AI-slop phrases" or "em dashes" warning for the new page
+
+Tell the user in a few lines what the gate found: hits by tell, what you rewrote, anything you pinned and why. If something can't be resolved without changing a fact or a deliberate brand choice, ask the user rather than publishing around it.
+
+## Phase 7 — Publish
+
+Only after the de-slop gate has passed. Regenerate the agent files once the sitemap entry exists (they're built from `sitemap.xml`):
 
 ```bash
 python3 scripts/build_agent_files.py
@@ -112,7 +133,9 @@ python3 scripts/build_agent_files.py
 
 This writes the Markdown copy `website/guides/<slug>.md` that AI agents receive when they request the page with `Accept: text/markdown`, and adds the article to `website/llms.txt`. Run it after **any** edit to a page, not only new articles, or agents keep getting the old text. `python3 scripts/build_agent_files.py --check` exits 1 if anything is stale. Commit the generated files with the article.
 
-## Phase 6 — After publishing
+Pushing `main` deploys the site: the Cloudflare Worker builds from it. So push only once the gate has passed and the user has said to publish.
+
+## Phase 8 — After publishing
 
 Tell the user, briefly:
 - that the article's App Store campaign shows **nothing at all** until it has about 24 hours and roughly 5 first-time downloads from distinct Apple IDs. An empty campaign row in week one is the expected state, not a broken link — don't report it as a failure, and don't "fix" it by changing the token.
@@ -135,3 +158,4 @@ Read these as needed rather than all upfront:
 | `references/article-templates.md` | Phase 3 — section skeletons for each of the three article types |
 | `references/persuasion.md` | Phase 4 — applied psychology, CTA placement, and the ethical limits |
 | `references/seo-technical.md` | Phase 5 — head tags, JSON-LD, tracking parameters, site wiring checklist |
+| `~/.claude/skills/kill-ai-slop/` (global skill, not part of this one) | Phase 6 — the de-slop gate: `SKILL.md` for the workflow, `references/` for the 35 tells and their fixes, `scripts/scan.mjs` for the scanner |
