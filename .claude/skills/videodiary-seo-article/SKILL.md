@@ -21,7 +21,7 @@ Verified layout — don't re-derive it, but do open a real page before writing:
 
 | | |
 |---|---|
-| Site root | `website/` (deployed to Cloudflare Pages, no build step, no template engine) |
+| Site root | `website/` (served by the Cloudflare Worker `videodiary` as static assets — see `wrangler.jsonc`; no build step, no template engine) |
 | New article | `website/guides/<slug>.html` — a flat file, **not** `<slug>/index.html` |
 | Canonical URL | `https://videodiary.io/guides/<slug>` — no `.html`, no trailing slash |
 | Facts source | `app.md` at the repo root — App Store listing, pricing, screenshots, keyword map |
@@ -103,6 +103,14 @@ python3 .claude/skills/videodiary-seo-article/scripts/check_article.py website/g
 `--site` adds the wiring checks; without it only the page itself is linted.
 
 It checks the mechanical things — tag lengths, JSON-LD validity, tracked CTA, link counts, alt text — so review time goes to the writing instead. Fix anything it flags before handing the page over.
+
+Last, regenerate the agent files, after the sitemap entry exists (they're built from `sitemap.xml`):
+
+```bash
+python3 scripts/build_agent_files.py
+```
+
+This writes the Markdown copy `website/guides/<slug>.md` that AI agents receive when they request the page with `Accept: text/markdown`, and adds the article to `website/llms.txt`. Run it after **any** edit to a page, not only new articles, or agents keep getting the old text. `python3 scripts/build_agent_files.py --check` exits 1 if anything is stale. Commit the generated files with the article.
 
 ## Phase 6 — After publishing
 

@@ -1,0 +1,84 @@
+---
+title: "How to Start a Video Diary in 2026 (Beginner's Guide)"
+description: "A simple, realistic routine for starting a video diary: when to record, what to say, how long entries should be, and how to make the habit stick."
+url: "https://videodiary.io/guides/how-to-start-a-video-diary"
+generator: scripts/build_agent_files.py
+---
+
+# How to start a video diary
+
+By [Riccardo Carlotto](https://videodiary.io/about) · Updated November 2026
+
+Starting a video diary sounds simple — point the camera at yourself and talk — and honestly, it is. The hard part isn't the recording; it's showing up again tomorrow. This guide gives you a realistic routine for starting a video journal you'll still be keeping six months from now.
+
+## Why a video diary instead of a notebook?
+
+A written journal keeps your words. A video diary keeps *you*: your voice on a tired Tuesday, the sunlight in your kitchen, the way you laugh when something finally went right. When you rewatch an entry a year later, you don't just remember the day — you're back in it. (More on this in our guide to the [benefits of video journaling](https://videodiary.io/guides/benefits-of-video-journaling).)
+
+## Step 1: Anchor it to a moment you already have
+
+Don't schedule journaling like a meeting. Attach it to something that already happens every day: the minute after you get into bed, the walk home, your first coffee. Habits stick when they ride on existing routines. If you need a nudge, set one gentle reminder — not five.
+
+## Step 2: Keep entries under two minutes
+
+The biggest beginner mistake is recording ten-minute monologues. They're exhausting to make and worse to rewatch. Aim for 30 seconds to 2 minutes. Constraint is your friend: when you know it's short, you say what actually matters.
+
+## Step 3: Start with a prompt, not a blank camera
+
+"So… today was a day" is how most unprompted entries begin. Instead, answer one question per entry: *What made today different? What am I avoiding? What do I want to remember about this week?* We've collected [30 video journal prompts](https://videodiary.io/guides/video-journal-prompts) if you want a supply.
+
+## Step 4: Don't perform — just talk
+
+One take. No retakes, no good lighting, no filters. The moment you start optimizing how you look, you've turned your diary into content, and content is a chore. A video diary is the one place on camera where nobody is watching — keep it that way.
+
+## Step 5: Attach a mood
+
+A quick "how did today feel?" tag turns a pile of clips into a record of patterns. After a few weeks you can see which weeks lifted you and which drained you — often before you'd have noticed it yourself.
+
+## Step 6: Rewatch monthly
+
+This is the step people skip, and it's where the whole practice pays off. Once a month, scroll back through your calendar and watch two or three old entries. You'll be surprised how much changed — and how much the person on screen deserves a bit more credit than you gave yourself at the time.
+
+## What should I say in my first video diary entry?
+
+In your first video diary entry, say where you are, how today went, and why you're starting. That's enough. Thirty seconds that begin "It's Tuesday, I'm on the sofa, and I want to remember what this year felt like" will mean more to you in twelve months than any polished introduction. Don't explain the project to an imaginary viewer. Talk to the version of you who'll watch this in a year.
+
+## What if I miss a day?
+
+If you miss a day, record tomorrow and don't make up for it. A video diary isn't a streak you can break; it's a calendar with some empty squares, and the empty squares tell you something too. Two missed days in a row is the real warning sign. When that happens, make the next entry tiny: ten seconds, one sentence, done. The habit only needs you to come back, not to catch up.
+
+## How much storage does a video diary take?
+
+A video diary takes roughly 60 to 90 MB per minute of iPhone video at 1080p, so a one-minute entry every day adds up to about 22 to 33 GB a year. Thirty-second entries halve that. Check your free space before you start, and decide early where the second copy lives. Our guide to [backing up a video journal](https://videodiary.io/guides/back-up-video-journal) covers what an iPhone backup does and doesn't include.
+
+## Do I need to show my face?
+
+No, you don't need to show your face in a video diary. Some people film the view from the window, their hands around a mug, or the street on the walk home, and talk over it. Your voice carries most of what you'll want back later. Many people start off-camera and turn the lens around after a few weeks, once the diary feels private enough.
+
+## Starting your video diary with the Video Diary app
+
+Video Diary was built around exactly this routine, and removes every excuse between you and your first entry:
+
+- **No setup:** no account, no onboarding quiz. Open the app and the camera is ready — tap the red REC button and you're journaling.
+- **A fresh prompt every day** sits right on the record screen (like *"What brings you comfort today?"*), so step 3 is handled for you.
+- **Mood tracking built in:** tag each entry with a mood and add an optional written note.
+- **A calendar of your days:** every entry lands on its date, so your monthly rewatch feels like flipping through a diary.
+- **Customizable reminders** nudge you at the moment you chose — and stay quiet otherwise.
+
+[Download Video Diary free on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8) and record your first entry tonight. Future you is already grateful.
+
+![Recording a video diary entry in the Video Diary app with a daily prompt and mood tracker](https://videodiary.io/assets/screenshot-2.png)
+
+**Quick answer:** To start a video diary, record a short (under two minutes) unedited video of yourself once a day, answering one simple prompt. Tag your mood, save it to a private app, and rewatch your entries once a month.
+
+## Keep reading
+
+- [30 video journal prompts](https://videodiary.io/guides/video-journal-prompts): Never face a blank camera — prompts for gratitude, growth, and everyday life.
+- [Benefits of video journaling](https://videodiary.io/guides/benefits-of-video-journaling): What video captures that written journals can't — and what the research says.
+- [One second a day, one movie a year](https://videodiary.io/guides/one-second-a-day-video-journal): How to record a tiny clip every day and turn a year into a film.
+
+## Start your video diary today
+
+Free on the App Store · Built for iPhone
+
+[Download Video Diary on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8)

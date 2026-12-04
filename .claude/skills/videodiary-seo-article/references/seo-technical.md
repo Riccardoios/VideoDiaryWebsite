@@ -45,7 +45,7 @@ Copy the head of the most recent file in `website/guides/` and change the values
 |---|---|
 | `<title>` | ≤ 60 characters. Lead with the target phrase, phrased the way people search it. |
 | `<meta name="description">` | 140–160 characters. Ad copy, not a summary. Include the target phrase naturally. |
-| `<link rel="canonical">` | **`https://videodiary.io/guides/<slug>` — no `.html`, no trailing slash.** Cloudflare Pages serves the flat `<slug>.html` file at the extensionless URL; a canonical with `.html` points at a URL the site doesn't advertise anywhere else. |
+| `<link rel="canonical">` | **`https://videodiary.io/guides/<slug>` — no `.html`, no trailing slash.** Cloudflare (Workers static assets) serves the flat `<slug>.html` file at the extensionless URL; a canonical with `.html` points at a URL the site doesn't advertise anywhere else. |
 | `og:url` | Byte-identical to the canonical. |
 | `og:title` / `og:description` | May differ from the title tag; write for a shared link. |
 | `og:image` / `twitter:image` | `https://videodiary.io/assets/og-image.png` unless a page-specific image exists. |

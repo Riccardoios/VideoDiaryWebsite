@@ -1,4 +1,13 @@
+# Content Signals (https://contentsignals.org): how this site's content may be
+# used after it is accessed.
+#   search   — building a search index and showing links/snippets in results
+#   ai-input — feeding content into AI answers, assistants and agents (RAG, grounding)
+#   ai-train — training or fine-tuning AI models
+# Every page here is public marketing material for the Video Diary app, so all
+# three are allowed.
+
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 Sitemap: https://videodiary.io/sitemap.xml
