@@ -18,6 +18,9 @@ How to start a video diary, keep it going, and choose the app to keep it in.
 - [Benefits of video journaling](https://videodiary.io/guides/benefits-of-video-journaling): What video captures that written journals can't, and what the research says.
 - [Best video diary app for iPhone](https://videodiary.io/guides/best-video-diary-app-iphone): What actually matters when choosing a video journal app (and what to avoid).
 - [Best video journaling apps](https://videodiary.io/guides/best-video-journaling-apps): Six apps compared on speed, privacy, clip length and price, including where mine loses.
+- [Best video diary apps for iPad](https://videodiary.io/guides/best-video-diary-app-ipad): Six apps with a real iPad version, and the well-known ones still without one.
+- [Free video diary apps, no subscription](https://videodiary.io/guides/free-video-diary-app-iphone): Which apps you can keep recording in without paying, and what free costs you.
+- [Apps for talking to the camera](https://videodiary.io/guides/talk-to-camera-journal-app): Six private video journals for saying it out loud, with AI and without.
 - [Journaling apps without AI](https://videodiary.io/guides/journaling-apps-without-ai): Six journaling apps that still keep AI away from your entries, checked one by one.
 - [Apple Journal for video journaling](https://videodiary.io/guides/apple-journal-video-journaling): Where Apple Journal works as a video diary, where it doesn’t, and what to use instead.
 - [Day One for video journaling](https://videodiary.io/guides/day-one-video-journaling): What Day One’s plans allow for video, and when a camera-first diary fits better.

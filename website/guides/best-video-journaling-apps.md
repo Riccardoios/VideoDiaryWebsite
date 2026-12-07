@@ -1,6 +1,6 @@
 ---
-title: "Best Video Journaling Apps in 2026 (Tested on iPhone)"
-description: "Six video journaling apps compared on speed, privacy, clip length, and price by the developer of one of them, including where the others win."
+title: "Best Video Journaling & Video Diary Apps for iPhone (2026)"
+description: "Six video journaling and video diary apps for iPhone compared on features, privacy and pricing by the developer of one, including where the others win."
 url: "https://videodiary.io/guides/best-video-journaling-apps"
 agent:
   instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
@@ -10,9 +10,11 @@ agent:
 generator: scripts/build_agent_files.py
 ---
 
-# Best video journaling apps in 2026
+# Best video journaling and video diary apps for iPhone in 2026
 
-By [Riccardo Carlotto](https://videodiary.io/about) · Updated November 2026
+By [Riccardo Carlotto](https://videodiary.io/about) · Updated December 2026
+
+The video journaling and video diary apps worth comparing on iPhone in 2026 are Video Diary, 1 Second Everyday, Confide, Day One, Apple Journal and Memovi. They differ most on features, privacy and price.
 
 If you want a video journal you'll still be keeping in six months, the feature list matters less than how many taps stand between opening the app and recording. Six apps here handle that differently, and they split cleanly by what you want back at the end: a film, a searchable record, or just the entries themselves. I built one of them, so I'll say up front which one it is and where it loses.
 
@@ -53,7 +55,7 @@ It's free to record daily. Premium ($6.99/week or $44.99/year in the US) adds co
 
 **Best for:** people who talk to process, and want to find "that time I talked about the job offer" a year later.
 
-Confide records video entries and then transcribes and organizes them, with an AI layer that gives feedback and turns entries into something closer to a conversation. Entries are end-to-end encrypted. It's free with a paid tier, runs on iPhone and iPad, and sits at 4.7 stars from around 8,100 ratings, a much larger base than mine.
+Confide records video entries and then transcribes and organizes them, with an AI layer that gives feedback and turns entries into something closer to a conversation. Entries are end-to-end encrypted. It's free with a paid tier, runs on iPhone with no iPad version listed, and sits at 4.7 stars from around 8,200 ratings, a much larger base than mine.
 
 **Where it beats me, plainly:** searchable speech is useful and I don't offer it, because offering it would mean sending your entries somewhere to be processed. Confide made the opposite call. If you want the transcript more than you want the entries left alone, use Confide. That's a tradeoff, not a flaw.
 
@@ -87,7 +89,7 @@ Memovi does daily clips with automatic daily, weekly, monthly and yearly chapter
 | --- | --- | --- | --- | --- | --- |
 | Video Diary | Private daily video diary | Any | No | iPhone, iPad | Free; Premium $44.99/yr |
 | 1 Second Everyday | Year-in-one-film montage | 1s free, 10s on Pro | No | iPhone, Android | Free; Pro $49.99/yr |
-| Confide | Searchable spoken entries | Any | Yes: transcription and AI feedback | iPhone, iPad | Free with paid tier |
+| Confide | Searchable spoken entries | Any | Yes: transcription and AI feedback | iPhone | Free with paid tier |
 | Day One | Writing, with video attached | Any (attachment) | Optional, on the Gold tier | Apple, Android, web | Free; Silver $49.99/yr |
 | Apple Journal | Free, already installed | Any (attachment) | On-device suggestions | iPhone, iPad, Mac | Free |
 | Memovi | Daily clips without a subscription | Any | No | Android (iOS coming) | Free; Pro one-time |
@@ -102,7 +104,7 @@ Ask yourself what you want to have in a year, and the choice mostly makes itself
 - **A six-minute film of your year:** 1 Second Everyday. The constraint is the feature.
 - **A searchable archive of your own thinking:** Confide. Accept the transcription tradeoff knowingly.
 - **Mostly writing, occasional video, on every device:** Day One.
-- **Nothing installed and nothing spent:** Apple Journal.
+- **Nothing installed and nothing spent:** Apple Journal. There are more in [free video diary apps with no subscription](https://videodiary.io/guides/free-video-diary-app-iphone).
 - **You're on Android:** Day One, or Memovi if you want daily clips without a subscription.
 
 If you're specifically shopping on iPhone and want the criteria rather than the picks, I go deeper on that in [what actually matters in a video diary app](https://videodiary.io/guides/best-video-diary-app-iphone).

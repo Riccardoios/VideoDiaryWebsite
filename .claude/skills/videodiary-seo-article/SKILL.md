@@ -42,6 +42,8 @@ Never start writing from a topic. Start from a query someone types when they are
 
 Read `references/keyword-strategy.md` for the scoring rubric, a seeded list of candidate queries for this app, and the cannibalization check against pages that already exist on videodiary.io. **Always run the cannibalization check** — the site already has eight guides and a second page targeting the same intent will split rankings rather than add them.
 
+Once a query passes, capture the searches ChatGPT actually runs for the buyer's version of that question (same file, "ChatGPT's search queries"). The wording that recurs goes in the slug, title, H1 and first sentence.
+
 If the user named a topic, still run it through the intent test and say so plainly if it looks like an impressions-only page. Offer the nearest commercial-intent variant instead. If they want it anyway, write it — just make sure they chose it knowingly.
 
 **Checkpoint.** Before drafting, show the user a five-line brief: target query, why it passes the intent test, article type, the working title, and where the file will live. Keep it short — this is a sanity check, not a proposal document. Skip the checkpoint only if the user has said to run end-to-end without stopping.
@@ -153,7 +155,7 @@ Read these as needed rather than all upfront:
 | File | Read it when |
 |---|---|
 | `app.md` (repo root, not part of this skill) | Phase 2 — the App Store listing itself: rating, prices, compatibility, screenshots, per-guide keyword map |
-| `references/keyword-strategy.md` | Phase 1 — choosing the query, seed keyword list, cannibalization check, refresh cadence |
+| `references/keyword-strategy.md` | Phase 1 — choosing the query, seed keyword list, capturing ChatGPT's search queries, cannibalization check, refresh cadence |
 | `references/product-brief.md` | Phases 2 and 4 — how to use those facts: honest weaknesses, competitor list, voice sample, CTA URLs |
 | `references/article-templates.md` | Phase 3 — section skeletons for each of the three article types |
 | `references/persuasion.md` | Phase 4 — applied psychology, CTA placement, and the ethical limits |

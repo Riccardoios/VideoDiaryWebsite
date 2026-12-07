@@ -1,6 +1,6 @@
 # Video Diary
 
-> Video Diary is the simplest video journaling app for iPhone. Record a video a day, track your mood, and turn clips into a movie of memories. No AI, private.
+> Video Diary is a private video diary app for iPhone and iPad. Record a video a day, track your mood, turn clips into a movie. No AI, and free to start.
 
 videodiary.io is the website of Video Diary, an independent iOS app by Riccardo Carlotto. Every page below links to its Markdown copy; the same Markdown is returned for any page URL requested with `Accept: text/markdown`.
 
@@ -8,7 +8,7 @@ To search the whole site instead of reading page by page, send GET https://video
 
 ## Main pages
 
-- [Video Diary: Simple, Private Video Journal App for iPhone](https://videodiary.io/index.md): Video Diary is the simplest video journaling app for iPhone. Record a video a day, track your mood, and turn clips into a movie of memories. No AI, private.
+- [Video Diary: Private Video Journal App for iPhone & iPad](https://videodiary.io/index.md): Video Diary is a private video diary app for iPhone and iPad. Record a video a day, track your mood, turn clips into a movie. No AI, and free to start.
 - [About Video Diary and Riccardo Carlotto](https://videodiary.io/about.md): Video Diary is made by one person, Riccardo Carlotto, an independent iOS developer. Who builds the app, why it has no AI, and how to get in touch.
 - [Video Journaling Guides — Video Diary](https://videodiary.io/guides/index.md): Guides to starting and keeping a video diary: how to begin, prompts to use, privacy tips, one-second-a-day journaling, montages, and more.
 
@@ -16,19 +16,22 @@ To search the whole site instead of reading page by page, send GET https://video
 
 - [How to Start a Video Diary in 2026 (Beginner's Guide)](https://videodiary.io/guides/how-to-start-a-video-diary.md): A simple, realistic routine for starting a video diary: when to record, what to say, how long entries should be, and how to make the habit stick.
 - [7 Benefits of Video Journaling (vs Written Journaling)](https://videodiary.io/guides/benefits-of-video-journaling.md): Why journaling on camera captures more than a notebook ever could: memory, emotion, self-awareness, and a habit that's easier to keep.
-- [Best Video Diary App for iPhone: What Actually Matters](https://videodiary.io/guides/best-video-diary-app-iphone.md): How to choose a video diary app for iPhone: recording speed, privacy, organization, and montages, plus why simpler beats feature-packed.
-- [Best Video Journaling Apps in 2026 (Tested on iPhone)](https://videodiary.io/guides/best-video-journaling-apps.md): Six video journaling apps compared on speed, privacy, clip length, and price by the developer of one of them, including where the others win.
+- [Best Video Diary App for iPhone: What Actually Matters](https://videodiary.io/guides/best-video-diary-app-iphone.md): How to choose the best video diary app for iPhone: recording speed, privacy, a calendar and montages, plus why simpler beats feature-packed.
+- [Best Video Journaling & Video Diary Apps for iPhone (2026)](https://videodiary.io/guides/best-video-journaling-apps.md): Six video journaling and video diary apps for iPhone compared on features, privacy and pricing by the developer of one, including where the others win.
 - [One Second a Day: Record a Video Every Day, Get a Movie](https://videodiary.io/guides/one-second-a-day-video-journal.md): How to keep a one-second-a-day video journal: a tiny daily habit that turns an ordinary year into a movie of memories.
 - [30 Video Journal Prompts for Your Video Diary](https://videodiary.io/guides/video-journal-prompts.md): Thirty prompts for daily reflection, gratitude, and growth, so you never face a blank camera in your video diary.
-- [How to Keep a Private Video Diary (No Cloud, No AI)](https://videodiary.io/guides/private-video-diary.md): Honest journaling needs privacy. What to look for in a private video diary: on-device storage, Face ID lock, no AI processing, no social feed.
+- [Private Video Diary App: No AI, Videos Stay on Your iPhone](https://videodiary.io/guides/private-video-diary.md): What makes a video diary app private: videos stored on your iPhone, no AI processing, no account, no social feed and a Face ID lock. Plus the red flags.
 - [Video Journaling for Mental Health & Self-Reflection](https://videodiary.io/guides/video-journaling-for-mental-health.md): How talking to the camera helps you process emotions, track your mood, and build self-awareness, plus tips to journal safely and kindly.
 - [How to Make a Memory Montage from Your Daily Videos](https://videodiary.io/guides/how-to-make-a-memory-montage.md): Turn everyday clips into one movie of memories: what to record, how to stay consistent, and how to auto-combine your videos into a montage.
-- [1 Second Everyday Alternatives: 6 Apps Worth Trying](https://videodiary.io/guides/1-second-everyday-alternatives.md): Six 1 Second Everyday alternatives compared on price, clip length, watermarks and privacy, with the parts of 1SE that are behind Pro, and who should stay.
-- [Journaling Apps Without AI: 6 That Still Qualify](https://videodiary.io/guides/journaling-apps-without-ai.md): Day One moved AI into its Gold tier this year. Six journaling apps that still keep AI away from your entries, checked app by app, with what each one costs.
+- [Best 1 Second Everyday Alternatives in 2026: 6 Apps](https://videodiary.io/guides/1-second-everyday-alternatives.md): Six 1 Second Everyday alternatives compared on price, clip length, watermarks and privacy, with the parts of 1SE that are behind Pro, and who should stay.
+- [Journaling Apps Without AI in 2026: 6 That Still Qualify](https://videodiary.io/guides/journaling-apps-without-ai.md): Day One moved AI into its Gold tier this year. Six journaling apps that still keep AI away from your entries, checked app by app, with what each one costs.
 - [Apple Journal for Video Journaling: Where It Falls Short](https://videodiary.io/guides/apple-journal-video-journaling.md): Apple Journal can hold videos, but it is a written journal first. Where it works for a video diary, where it doesn't, and what to use if you'd rather talk.
 - [Day One for Video Journaling: What Works, What Doesn't](https://videodiary.io/guides/day-one-video-journaling.md): Day One can hold video, but only on a paid plan, and it was built for writing. Where it works as a video journal, where it doesn't, and who should stay on it.
 - [Mood Tracker With Video Journal: 5 Apps Compared](https://videodiary.io/guides/mood-tracker-video-journal.md): Most mood trackers take a photo or a voice memo, not a video. Five iPhone apps that pair a mood log with real video entries, what each costs and who each suits.
 - [How to Back Up a Video Journal on iPhone](https://videodiary.io/guides/back-up-video-journal.md): Your iPhone backup may not include your video journal. How to check, what a year of clips weighs, and a backup routine that keeps the copies private.
+- [Best Video Diary Apps for iPad in 2026: 6 Compared](https://videodiary.io/guides/best-video-diary-app-ipad.md): Six video diary apps with a real iPad version in 2026, checked against today's App Store listings, plus the well-known ones that are still iPhone only.
+- [Free Video Diary Apps for iPhone With No Subscription (2026)](https://videodiary.io/guides/free-video-diary-app-iphone.md): Which video diary apps for iPhone are free with no subscription in 2026, which only look free, and which offer a one-time purchase. Prices checked today.
+- [Private Video Journaling Apps for Talking to Camera (2026)](https://videodiary.io/guides/talk-to-camera-journal-app.md): Six private video journaling apps for talking to the camera and processing your feelings: which keep entries in local storage, and which add AI.
 
 ## Optional
 

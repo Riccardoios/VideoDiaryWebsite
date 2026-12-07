@@ -12,7 +12,7 @@ generator: scripts/build_agent_files.py
 
 # About Video Diary
 
-Made by Riccardo Carlotto · Updated November 2026
+Made by Riccardo Carlotto · Updated December 2026
 
 Video Diary is a video journaling app for iPhone and iPad, made by one person: Riccardo Carlotto, an independent iOS developer. Riccardo designs, builds and supports the app, and writes the guides on this site.
 
@@ -22,7 +22,7 @@ Video Diary is a video journaling app for iPhone and iPad, made by one person: R
 
 Riccardo Carlotto makes Video Diary, and built it for a personal need first. In Riccardo's words: "I wanted a way to vent my emotions that I could re-watch later. Watching myself back, I see from a third-person perspective what I feel, who I am, what I like and what I don't. It lets me dive deep into my emotions and my patterns."
 
-The first version of Video Diary went live on the App Store on 22 January 2022, and Riccardo has shipped updates ever since. Version 2.28 is the current release. The App Store lists Riccardo as the developer, and all of Riccardo's apps are on the [App Store developer page](https://apps.apple.com/us/developer/riccardo-carlotto/id1522617028).
+The first version of Video Diary went live on the App Store on 22 January 2022, and Riccardo has shipped updates ever since. Version 2.29 is the current release. The App Store lists Riccardo as the developer, and all of Riccardo's apps are on the [App Store developer page](https://apps.apple.com/us/developer/riccardo-carlotto/id1522617028).
 
 ## Why does Video Diary have no AI?
 

@@ -1,5 +1,5 @@
 ---
-title: "Journaling Apps Without AI: 6 That Still Qualify"
+title: "Journaling Apps Without AI in 2026: 6 That Still Qualify"
 description: "Day One moved AI into its Gold tier this year. Six journaling apps that still keep AI away from your entries, checked app by app, with what each one costs."
 url: "https://videodiary.io/guides/journaling-apps-without-ai"
 agent:
@@ -10,9 +10,11 @@ agent:
 generator: scripts/build_agent_files.py
 ---
 
-# Journaling apps without AI: 6 that still qualify
+# Journaling apps without AI in 2026: 6 that still qualify
 
-By [Riccardo Carlotto](https://videodiary.io/about) · Updated November 2026
+By [Riccardo Carlotto](https://videodiary.io/about) · Updated December 2026
+
+Six journaling apps still do no AI processing of your journal entries in 2026: Cozy, Penzu, Apple Journal for now, Diarium, Day One on Basic or Silver, and Video Diary.
 
 This list is shorter than it was a year ago. Day One, the app most people land on first, moved summaries, prompts and a chat interface into a new Gold tier in April 2026. Apple has said Journal gets AI writing prompts in iOS 27. Most of the pages currently ranking for this question were written before either happened, which is why several of them still tell you Day One has no AI in it.
 

@@ -1,6 +1,6 @@
 ---
-title: "How to Keep a Private Video Diary (No Cloud, No AI)"
-description: "Honest journaling needs privacy. What to look for in a private video diary: on-device storage, Face ID lock, no AI processing, no social feed."
+title: "Private Video Diary App: No AI, Videos Stay on Your iPhone"
+description: "What makes a video diary app private: videos stored on your iPhone, no AI processing, no account, no social feed and a Face ID lock. Plus the red flags."
 url: "https://videodiary.io/guides/private-video-diary"
 agent:
   instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
@@ -10,15 +10,19 @@ agent:
 generator: scripts/build_agent_files.py
 ---
 
-# How to keep a private video diary
+# Private video diary apps: no AI, local storage, Face ID
 
-By [Riccardo Carlotto](https://videodiary.io/about) · Updated November 2026
+By [Riccardo Carlotto](https://videodiary.io/about) · Updated December 2026
+
+A private video diary app is one where the videos never leave your control: they sit in local storage on your iPhone, no AI reads them, and nobody else can open the app.
+
+**Quick answer:** A private video diary app keeps your videos in local storage on your iPhone or in your own iCloud, runs no AI on them, needs no account, has no social feed, and locks behind Face ID. If an app fails any of those, don't trust it with your unguarded self. **Video Diary**, the app I make, meets all five on iPhone and iPad. Its Face ID lock and iCloud backup are part of Premium.
 
 A diary only works if you're honest in it, and you're only honest when you're certain nobody's watching. That was easy with a notebook and a drawer. With video, your most unguarded moments are files on a phone, so privacy is what the whole habit stands on. Here's what a private video diary looks like, and the red flags to avoid.
 
 ## Why does privacy change what you record?
 
-Privacy changes what you record because you only tell the truth to a camera you trust. People who journal on camera for an audience, even a potential one, perform. They sit up straighter, skip the embarrassing parts, narrate instead of confess. The therapeutic value of journaling comes precisely from the parts you'd never post. If any part of your brain believes the video could be seen, analyzed, or leaked, that part will quietly censor you, and your diary becomes a highlight reel.
+Privacy changes what you record because you only tell the truth to a camera you trust. People who journal on camera for an audience, even a potential one, perform. They sit up straighter, skip the embarrassing parts, narrate instead of confess. The therapeutic value of journaling comes precisely from the parts you'd never post. If any part of your brain believes the video could be seen, analyzed, or leaked, that part will quietly censor you, and your diary becomes a highlight reel. If venting on camera is what you want an app for, I've compared [private apps for talking to the camera](https://videodiary.io/guides/talk-to-camera-journal-app).
 
 ## What should a private video diary app have?
 
@@ -72,8 +76,6 @@ Video Diary's App Store description says "private by design," and here's what th
 [Download Video Diary free](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8) and record the entry you'd never say out loud anywhere else. That's the one worth keeping.
 
 ![Video Diary gallery: a private video diary with no social features](https://videodiary.io/assets/screenshot-3.png)
-
-**Quick answer:** A private video diary keeps videos on your device or personal iCloud, uses no AI processing, requires no account, has no social features, and locks behind Face ID. If an app fails any of those, don't trust it with your unguarded self.
 
 ## Keep reading
 

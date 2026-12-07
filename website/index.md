@@ -1,6 +1,6 @@
 ---
-title: "Video Diary: Simple, Private Video Journal App for iPhone"
-description: "Video Diary is the simplest video journaling app for iPhone. Record a video a day, track your mood, and turn clips into a movie of memories. No AI, private."
+title: "Video Diary: Private Video Journal App for iPhone & iPad"
+description: "Video Diary is a private video diary app for iPhone and iPad. Record a video a day, track your mood, turn clips into a movie. No AI, and free to start."
 url: "https://videodiary.io/"
 agent:
   instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
@@ -22,7 +22,7 @@ Open the app, tap record, done. Video Diary is a private video journal for iPhon
 
 [Download Video Diary on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8)
 
-**4.4** on the App Store · Free
+**4.3** on the App Store · Free
 
 ![Video Diary app calendar view showing a video journal entry recorded every day of the month](https://videodiary.io/assets/screenshot-1.png)
 
@@ -76,6 +76,9 @@ How to start a video diary, keep it going, and choose the app to keep it in.
 - [Benefits of video journaling](https://videodiary.io/guides/benefits-of-video-journaling): What video captures that written journals can't, and what the research says.
 - [Best video diary app for iPhone](https://videodiary.io/guides/best-video-diary-app-iphone): What actually matters when choosing a video journal app (and what to avoid).
 - [Best video journaling apps](https://videodiary.io/guides/best-video-journaling-apps): Six apps compared on speed, privacy, clip length and price, including where mine loses.
+- [Best video diary apps for iPad](https://videodiary.io/guides/best-video-diary-app-ipad): Six apps with a real iPad version, and the well-known ones still without one.
+- [Free video diary apps, no subscription](https://videodiary.io/guides/free-video-diary-app-iphone): Which apps you can keep recording in without paying, and what free costs you.
+- [Apps for talking to the camera](https://videodiary.io/guides/talk-to-camera-journal-app): Six private video journals for saying it out loud, with AI and without.
 - [Journaling apps without AI](https://videodiary.io/guides/journaling-apps-without-ai): Six journaling apps that still keep AI away from your entries, checked one by one.
 - [Apple Journal for video journaling](https://videodiary.io/guides/apple-journal-video-journaling): Where Apple Journal works as a video diary, where it doesn’t, and what to use instead.
 - [Day One for video journaling](https://videodiary.io/guides/day-one-video-journaling): What Day One’s plans allow for video, and when a camera-first diary fits better.
@@ -138,9 +141,9 @@ Open the Gallery tab and tap Create Montage. Video Diary automatically combines 
 
 [Learn more: how to make a memory montage →](https://videodiary.io/guides/how-to-make-a-memory-montage)
 
-### Is Video Diary free?
+### Is Video Diary free, or does it need a subscription?
 
-Yes. It's free to download and free for daily video journaling. An optional Premium subscription adds exclusive color palettes, unique fonts, Face ID lock, and iCloud backup.
+Video Diary is free to download and free for daily video journaling: recording needs no subscription. An optional Premium subscription adds exclusive color palettes, unique fonts, Face ID lock, and iCloud backup.
 
 [Get Video Diary free on the App Store →](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8)
 

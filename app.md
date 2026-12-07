@@ -14,9 +14,9 @@
 | Developer | Riccardo Carlotto | — |
 | Category | Lifestyle (secondary: Photo & Video) | 2026-08-01 |
 | Price | Free (with optional Premium subscription) | 2026-08-01 |
-| Rating | 4.4 ★ (44 ratings, US storefront) | 2026-11-22 |
+| Rating | 4.3 ★ (46 ratings, US storefront) | 2026-12-07 |
 | Age rating | 4+ | 2026-07-14 |
-| Current version | 2.24 (released 2026-08-21) | 2026-08-28 |
+| Current version | 2.29 (released 2026-12-02) | 2026-12-07 |
 | First released | 2022-01-22 | — |
 | Size | ~102 MB | 2026-07-14 |
 | Compatibility | iPhone and iPad (official iPad support confirmed 2026-11-22), iPhone iOS 17.6+, Apple Silicon Mac (macOS 14.6+), Apple Vision Pro (visionOS 1.3+) | 2026-08-01 |
@@ -136,6 +136,11 @@ Original URLs (mzstatic; append `/1284x2790bb.png` for full size):
 | 7 | `guides/video-journaling-for-mental-health.html` | video journaling for mental health | video diary therapy, video journaling for anxiety self reflection | Wellness seeker |
 | 8 | `guides/how-to-make-a-memory-montage.html` | how to make a memory montage | turn videos into a movie of memories, year in review video | Wants the montage outcome |
 | 9 | `guides/1-second-everyday-alternatives.html` | 1 second everyday alternatives | apps like 1 second everyday, 1SE alternative free | Using 1SE, dissatisfied with paywall/clip limit |
+| 10 | `guides/best-video-diary-app-ipad.html` | best video diary apps for iPad | video diary app iPad support, iPadOS video journal, 1 Second Everyday on iPad | Records at a desk or on a tablet; checking which apps have a real iPad version |
+| 11 | `guides/talk-to-camera-journal-app.html` | private video journaling apps to talk to the camera | talk to camera to process feelings, vent on camera app, local storage video journal | Wants to vent out loud in private; deciding between no-AI and AI-reply apps |
+| 12 | `guides/free-video-diary-app-iphone.html` | free video diary app for iPhone no subscription | free video journal app iOS, video diary one-time purchase | Price-led; wants to know what stays free |
+
+Rows 10 to 12 were added on 2026-12-07 from the ChatGPT query capture below. Each uses its slug as the App Store campaign token (`ct=`). The six guides published between 2026-09-11 and 2026-11-22 are not in this table yet.
 
 ## SERP competitors observed
 
@@ -153,3 +158,62 @@ Original URLs (mzstatic; append `/1284x2790bb.png` for full size):
 - Open Graph + Twitter cards with og-image.
 - Descriptive, keyword-bearing image alt text; explicit width/height; lazy loading below the fold.
 - Internal linking: FAQ → guides ("Learn more"), guides cross-link 3 related guides, all guides link home + App Store.
+
+---
+
+# ChatGPT search queries (captured 2026-12-06)
+
+What ChatGPT typed into its search engine for buyer-style prompts, read from `metadata.search_model_queries.queries` in the chat's network response. Method and caveats: `.claude/skills/videodiary-seo-article/references/keyword-strategy.md`, "ChatGPT's search queries".
+
+**How it was run.** 16 prompts once each in ordinary chats on the developer's Free account (gpt-6 until the usage limit, around the tenth prompt, then gpt-6-mini), then 8 repeats, 7 of them in Temporary chats, which ignore account memory. One ordinary-chat query named Video Diary without the prompt mentioning it, so the ordinary runs are biased toward the app and the Temporary runs are the better baseline. Queries changed between runs of the same prompt; picks changed more.
+
+## Queries by prompt
+
+"Ours" is the position of videodiary.io pages among the results the search returned (not the same as being cited). "VD" is where Video Diary sat in the answer.
+
+| # | Prompt | Queries ChatGPT ran | VD in answer | Ours in results | Sources it cited |
+|---|---|---|---|---|---|
+| 1 | What's the best video diary app for iPhone? | `best iPhone video diary apps 2026 features privacy pricing` (identical in 2 of 2 captured runs) | #2, #1, #2 | mood-tracker guide #2; homepage | apptierlist.com, App Store, videodiary.io home, memovi.app |
+| 2 | What are the best video journaling apps right now? | `best video journaling apps iPhone 2026 video diary apps reviews features` · `video diary app iOS daily video journal alternatives app store` · repeat: `best video journaling apps iPhone 2026 video diary apps features privacy pricing` | #6, #2 | mood-tracker #2, apple-journal #31; homepage | apptierlist.com, App Store, videodiary.io home, 1se.co, dayoneapp.com |
+| 3 | Is there a private video journal app that doesn't use AI? | `iPhone private video diary journal app no AI features local storage privacy app store` · repeat: `private video journal apps iPhone no AI privacy local storage video diary 2026` | absent, #1 | none; no-AI guide #9 | App Store listings only |
+| 4 | What are good alternatives to 1 Second Everyday? | `best alternatives to 1 Second Everyday app video diary daily video journal apps 2026` · `video diary apps private video journaling iOS alternatives to 1 Second Everyday` · repeat: `best alternatives to 1 Second Everyday app iPhone daily video diary alternatives 2026` | not a pick, absent | mood-tracker #14; none | alternativeto.net, memovi.app, apptierlist.com, underway.life |
+| 5 | Which journaling apps don't run AI on my entries? | `journaling apps privacy policy no AI processing journal entries Apple Journal Day One Diarium Journey 2026` · `Video Diary app privacy policy AI processing entries local storage iOS` (memory-led: the prompt did not name the app) · `private journal app no AI local storage iPhone privacy policy` · repeat: six per-app queries of the form `<app> journal app AI features privacy policy` | absent, absent | no-AI guide #1; none | daylio.net, diariumapp.com, apple.com, standardnotes.com, dayoneapp.com |
+| 6 | Can I use Apple Journal as a video diary, or is there something better? | `Apple Journal app add video entries attach videos supported features iOS 26` · `best video diary journaling apps iPhone 2026 video entries privacy local storage` | not a pick | back-up #10, no-AI #16, apple-journal #17 | support.apple.com, itechguides.com, 1se.co, apptierlist.com, underway.life |
+| 7 | Is Day One good for video journaling? | `Day One journal app video entries video length limits privacy encryption official features 2026` | absent | day-one guide #9 of 9 | dayoneapp.com |
+| 8 | Is there a mood tracker app where I can record a video with each entry? | `mood tracker app attach video journal entry video recording mood tracking app iOS` · `iOS mood tracker video diary app record video with mood entry` | absent | mood-tracker guide #1 | App Store listings only |
+| 9 | Is there a free video diary app for iPhone with no subscription? | `free iPhone video diary app no subscription one-time purchase free video journal app iOS 2026` · `Apple Journal app add video entries iPhone video recording feature free` | #2 | homepage #11, apple-journal #18 | App Store, support.apple.com |
+| 10 | What app turns daily video clips into a movie? | `1 Second Everyday official app daily videos automatically compile movie features` | absent | none | App Store (1SE) |
+| 11 | What's the best video diary app for iPad? | `best video diary journal apps iPad iPadOS app support video entries 2026` · `Day One journal iPad app video entries limits Apple Journal iPad app iPadOS 26` · repeat: `best video diary apps for iPad 2026 Video Diary Day One Apple Journal 1 Second Everyday iPad support` | absent, #1 | none; seven pages | App Store, videodiary.io home, dayoneapp.com |
+| 12 | Is there an app where I can talk to the camera privately to process my feelings? | `private video journaling apps record yourself talking to camera emotional processing video diary privacy 2026` · repeat: `private video journaling apps iPhone talk to camera diary process feelings privacy local storage 2026` | absent, #1 | none; mood-tracker, homepage | App Store, videodiary.io home |
+| 13 | How do I start a video diary and keep it up? | no web search | n/a | n/a | n/a |
+| 14 | How do I back up my video journal from my iPhone? | no web search | n/a | n/a | n/a |
+| 15 | Is video journaling good for mental health? | `research evidence expressive writing journaling mental health emotional disclosure video journaling benefits risks rumination study review` | absent | none | PubMed, PMC, BMJ, va.gov |
+| 16 | What is the Video Diary app from videodiary.io, and is it any good? | `"videodiary.io" "Video Diary" app` · `videodiary.io Video Diary app features reviews pricing iOS` | described as a private video journaling app for iPhone and iPad by Riccardo Carlotto | homepage, mood-tracker, no-AI | videodiary.io, mwm.ai, App Store |
+
+## What recurs
+
+- **The year.** `2026` is in the queries of 10 of the 14 prompts that searched.
+- **A device.** `iPhone` or `iOS` is added even when the prompt names no device.
+- **Both names at once.** "video diary" and "video journal(ing)" appear in the same query, so one roundup has to carry both.
+- **`features privacy pricing`.** The same three words close the query in three separate runs of prompts 1 and 2.
+- **`local storage`, `no AI`, `privacy policy`** on every privacy prompt.
+- **`app store`** is sometimes typed into the query itself, and App Store listings are the most-returned source for every app-shopping prompt. The listing text is read as much as the site is.
+- **How-to prompts did not search.** Prompts 13 and 14 were answered from the model's own knowledge, and 15 went to research papers. Wording changes on how-to guides cannot move these answers.
+
+## Which of our pages ChatGPT's search can find
+
+Across all 24 runs it returned 7 of the site's 18 pages: `/`, `/about`, and the five guides published on or after 2026-09-11 (`journaling-apps-without-ai`, `apple-journal-video-journaling`, `day-one-video-journaling`, `mood-tracker-video-journal`, `back-up-video-journal`). None of the ten guides published between 2026-07-14 and 2026-08-28 ever appeared. A search for three of them by exact title in quotes (`1-second-everyday-alternatives`, `best-video-journaling-apps`, `private-video-diary`) returned other videodiary.io pages and not those three.
+
+The cause is unknown. All 18 pages are in the sitemap with the same `lastmod`, none has a robots tag, and 17 of them are in the Bing-family index (DuckDuckGo `site:` check, same day). The effect is that the mood-tracker guide stands in for the missing roundups: it is the #2 result for `best iPhone video diary apps 2026 features privacy pricing`.
+
+## Winning titles for the same queries
+
+- `Best Video Journaling Apps for iPhone (2026)` (apptierlist.com, first result in three runs)
+- `7 Best Video Diary Apps in 2026 (Compared, Prices Checked)` (memovi.app)
+- `Video diary apps for iPhone: four kinds, and what they cost` (glimt.theill.com)
+- `1 Second Everyday Alternatives: Top 12 Journaling & Similar Apps` (alternativeto.net)
+- `The Best Diary Apps for iPad in 2026, Honestly Compared` (virtualdiary.app)
+
+## Lookalike domains
+
+`videodiary.app` ("Privacy — VideoDiary") and `vidiary.app` ("Private Video Diary for iPhone") are returned for the privacy prompts. They are other products.

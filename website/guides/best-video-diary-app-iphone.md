@@ -1,6 +1,6 @@
 ---
 title: "Best Video Diary App for iPhone: What Actually Matters"
-description: "How to choose a video diary app for iPhone: recording speed, privacy, organization, and montages, plus why simpler beats feature-packed."
+description: "How to choose the best video diary app for iPhone: recording speed, privacy, a calendar and montages, plus why simpler beats feature-packed."
 url: "https://videodiary.io/guides/best-video-diary-app-iphone"
 agent:
   instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
@@ -12,7 +12,11 @@ generator: scripts/build_agent_files.py
 
 # Best video diary app for iPhone: what actually matters
 
-By [Riccardo Carlotto](https://videodiary.io/about) · Updated November 2026
+By [Riccardo Carlotto](https://videodiary.io/about) · Updated December 2026
+
+The best video diary app for iPhone is the one that opens straight to the camera, keeps your videos private with no AI and no feed, files entries on a calendar, and turns your clips into a montage.
+
+**Quick answer:** Judge a video diary app for iPhone on five things: the time from open to recording, privacy you can verify, a calendar that shows your entries, a montage at the end, and a price that doesn't charge you to record. **Video Diary**, the app I make, is built around those five. For the apps themselves, see [six video journaling and video diary apps compared side by side](https://videodiary.io/guides/best-video-journaling-apps).
 
 Search the App Store for a video diary app and you'll find everything from social video platforms in disguise to journal apps that want to transcribe your feelings with AI. Most reviews just list ten apps and call it a day. This guide does something more useful: it tells you what decides whether a video journal app works, so you can judge any app, including ours.
 
@@ -52,7 +56,7 @@ You can use the Camera app as a video diary, but most people give up within a mo
 
 ## Does a video diary app work on iPad too?
 
-Video Diary runs on iPhone and iPad. Most people still record on the iPhone, because it's the camera that's always with them. Before you pay for any app, check which devices it supports, and whether your entries move with you if you switch devices.
+Video Diary runs on iPhone and iPad. Most people still record on the iPhone, because it's the camera that's always with them. Before you pay for any app, check which devices it supports, and whether your entries move with you if you switch devices. If the iPad is where you'll record, I've checked [which video diary apps have an iPad version](https://videodiary.io/guides/best-video-diary-app-ipad).
 
 ## Where Video Diary fits
 
@@ -67,8 +71,6 @@ We built Video Diary to score perfectly on exactly these five criteria:
 It holds a 4.5★ rating on the App Store, and it does one thing well: video journaling. [Try Video Diary free](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8) and see if it earns the spot on your home screen.
 
 ![Video Diary app gallery on iPhone showing daily video journal clips and montage creation](https://videodiary.io/assets/screenshot-3.png)
-
-**Quick answer:** The best video diary app for iPhone is the one that opens straight to the camera, keeps your videos private (no AI, no feed), organizes entries on a calendar, and can turn your clips into a montage. Judge any app against those five criteria before you commit your memories to it.
 
 ## Keep reading
 

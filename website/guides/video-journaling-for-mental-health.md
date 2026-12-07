@@ -35,7 +35,7 @@ Practice video journaling safely by keeping entries short, ending on something s
 - **Keep entries short (1–3 minutes).** Venting has diminishing returns; long spirals on camera can rehearse distress instead of processing it. Say it, name it, close the app.
 - **End with one stabilizing question.** After the hard part, answer something like "what's still okay?" or "what's one thing I can do tomorrow?" It closes the entry with something you can do instead of a spiral.
 - **Don't force daily perfection.** Journal when there's something to process; a missed week is not a failure.
-- **Privacy is a precondition.** You will not be honest with an app you don't trust, so use one with no AI analysis, no cloud processing, and a Face ID lock. (Here's [what a private video diary looks like](https://videodiary.io/guides/private-video-diary).)
+- **Privacy is a precondition.** You will not be honest with an app you don't trust, so use one with no AI analysis, no cloud processing, and a Face ID lock. (Here's [what a private video diary looks like](https://videodiary.io/guides/private-video-diary).) If you're still choosing one, I've compared [private apps for talking to the camera](https://videodiary.io/guides/talk-to-camera-journal-app).
 - **Know the limits.** A video diary is a tool for reflection, not treatment. If you're dealing with persistent depression, anxiety, or crisis, talk to a professional. The diary can support that work, not replace it.
 
 ## What should you record on a hard day?

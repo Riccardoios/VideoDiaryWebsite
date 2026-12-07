@@ -4,6 +4,7 @@
 - The funnel model
 - Scoring rubric
 - Seed queries for Video Diary
+- ChatGPT's search queries
 - Cannibalization check
 - Refreshing existing pages
 - Where AI-assistant traffic comes from
@@ -63,6 +64,40 @@ The site's existing eight guides sit almost entirely here — see the guide/keyw
 - The no-AI position. Every journaling app is racing to add AI transcription and summaries. A significant group of people specifically don't want their most private thoughts processed in someone else's cloud, and almost nobody is writing for them. This is the strongest differentiated angle the site has.
 - ~~Mac support~~: don't target it. The app launches on Mac but doesn't run well there, and the developer doesn't want it advertised.
 - Localized-market queries. The app ships in seven languages and the user base skews US then Germany; German-language equivalents of Tier 1 queries face far less competition than English ones. Only pursue if the site can serve localized pages properly.
+
+## ChatGPT's search queries
+
+The seed list above is a set of guesses. This is how to replace a guess with evidence.
+
+When ChatGPT answers with web search on, it does not search for the user's sentence. It rewrites the prompt into one or more search-engine queries, reads the pages that rank for them, and cites from those. The rewritten queries are readable in the page's own network traffic, and they are the best evidence available of the wording a page has to rank for. Capture them before settling on a title.
+
+**How to capture.** Run on 2026-12-06 with gpt-6 and gpt-6-mini. The key name has changed before and may change again.
+
+1. Signed in to chatgpt.com, start a new chat and send one prompt, worded the way a buyer would ask it ("What's the best video diary app for iPhone?"). One prompt per chat, so earlier prompts don't colour the rewrite. Use **Temporary chat**: it ignores the account's memory and keeps the test out of the chat history.
+2. Copy the id that follows `/c/` in the URL.
+3. Open DevTools, go to Network, paste the id into the filter, and reload the page.
+4. Open the request named after that id (`backend-api/conversations/<id>`), choose Response, and search for `queries`.
+5. The strings under `metadata.search_model_queries.queries` are what ChatGPT searched. The same response lists every page the search returned under `search_result_groups`, in order, which shows where our pages rank and who outranks them.
+
+An agent driving the browser cannot read response bodies through the network tool. What worked: wrap `window.fetch` in the page before sending the prompt, copy the streamed reply to `POST backend-api/f/conversation` as it arrives, and read the same keys from that text. The wrapper is lost on a page reload, so move between chats with the New chat button.
+
+**How to read the result.**
+
+- The queries vary between runs, accounts and models. Run the prompts that matter twice and act on wording that recurs. A phrase seen once is an anecdote. The app picks vary more than the queries: the same prompt left Video Diary out in one run and put it first in the next.
+- Watch for qualifiers ChatGPT adds on its own: a year, a device, the word "app". A title that already carries the qualifier is a closer match.
+- Record who gets cited. If every cited page is a big publisher's listicle, the query has a winnability problem, and wording won't fix it. For app-shopping prompts the most-returned source is the App Store listing, so the listing's own text matters as much as the site.
+- Memory skews the rewrite. In an ordinary chat on the developer's account, one query named Video Diary although the prompt didn't. Temporary chats avoid memory, but custom instructions still apply to them.
+- Not every prompt searches. "How do I start a video diary" and "how do I back up my video journal" were answered with no web search, and a mental-health prompt went to research papers. No wording change on a how-to guide moves those answers.
+
+**Where the wording goes.** Title tag, H1, the first sentence of the page, the Quick answer block, and one H2 phrased as the question. On a new page, the slug as well. Existing slugs stay as they are: a rename throws away what is already indexed.
+
+**What not to do with it.** Don't repeat the phrase through the body. Once in each of those positions is the whole technique. More than that reads as stuffing to ranking systems, and the de-slop gate will flag it.
+
+**Check the page can be found at all.** ChatGPT can only cite what its search returns, so wording is wasted on a page it cannot find. Being in Bing is not enough. On 2026-12-06 DuckDuckGo's `site:videodiary.io` listed 17 of the site's 18 pages, yet ChatGPT's own searches only ever returned 7: the homepage, `/about`, and the five guides published since 2026-09-11. The test that settles it is to ask ChatGPT, in a Temporary chat, to search the web for the page's exact title in quotes, then look for the URL under `search_result_groups`. Run that test on a page before spending time on its wording.
+
+(`https://html.duckduckgo.com/html/?q=site%3Avideodiary.io` is still the quick way to see the Bing-family index. Don't use Bing's own `site:` search from an automated browser: it returned unrelated pages even for a control domain.)
+
+Captured queries live in `app.md` under "ChatGPT search queries", with the capture date.
 
 ## Cannibalization check
 
