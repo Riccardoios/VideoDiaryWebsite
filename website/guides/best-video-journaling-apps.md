@@ -141,7 +141,7 @@ Budget roughly a gigabyte or two a year for short daily clips, depending on leng
 
 ## Keep reading
 
-- [How to start a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
+- [How to make a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
 - [Best video diary app for iPhone](https://videodiary.io/guides/best-video-diary-app-iphone): The five criteria that decide whether a video journal app is worth your year.
 - [Keeping a private video diary](https://videodiary.io/guides/private-video-diary): Why privacy matters for honest journaling, and how to lock your entries down.
 

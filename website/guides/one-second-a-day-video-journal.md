@@ -1,6 +1,6 @@
 ---
-title: "One Second a Day: Record a Video Every Day, Get a Movie"
-description: "How to keep a one-second-a-day video journal: a tiny daily habit that turns an ordinary year into a movie of memories."
+title: "One Second a Day App: Record a Clip Daily, Get a Movie"
+description: "How to do one second a day, what to look for in the app you use, and how a tiny daily clip turns an ordinary year into a movie of your memories."
 url: "https://videodiary.io/guides/one-second-a-day-video-journal"
 agent:
   instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
@@ -10,11 +10,11 @@ agent:
 generator: scripts/build_agent_files.py
 ---
 
-# One second a day: the tiniest video journal that becomes a movie
+# One second a day: how to do it, and which app to use
 
-By [Riccardo Carlotto](https://videodiary.io/about) · Updated November 2026
+By [Riccardo Carlotto](https://videodiary.io/about) · Updated December 2026
 
-Record one second of video every day for a year, stitch the clips together, and you get a six-minute film of your life that will hit you harder than any photo album. The "one second a day" idea became famous through a TED talk and the 1 Second Everyday app, and it works. Here's how to do it, why it works, and how to avoid the trap that makes most people quit by March.
+Record one second of video every day for a year, stitch the clips together, and you get a six-minute film of your life that will hit you harder than any photo album. The "one second a day" idea became famous through a TED talk and the 1 Second Everyday app, and it works. Here's how to do it, why it works, and how to avoid the trap that makes most people quit by March. If you came for the app: any one second a day app needs to open straight to the camera and stitch the clips for you. I compared 1 Second Everyday with six alternatives, prices included, in [1 Second Everyday alternatives](https://videodiary.io/guides/1-second-everyday-alternatives).
 
 ## Why one second is enough
 
@@ -73,8 +73,8 @@ Video Diary handles this workflow without locking you into the one-second constr
 ## Keep reading
 
 - [How to make a memory montage](https://videodiary.io/guides/how-to-make-a-memory-montage): Turn your daily clips into one movie without editing a frame.
-- [How to start a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
-- [30 video journal prompts](https://videodiary.io/guides/video-journal-prompts): Prompts for gratitude, growth and ordinary days, so you never face a blank camera.
+- [How to make a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
+- [30 video diary ideas and prompts](https://videodiary.io/guides/video-journal-prompts): Prompts for gratitude, growth and ordinary days, so you never face a blank camera.
 
 ## Start your video diary today
 

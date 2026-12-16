@@ -1,6 +1,6 @@
 ---
-title: "How to Start a Video Diary in 2026 (Beginner's Guide)"
-description: "A simple, realistic routine for starting a video diary: when to record, what to say, how long entries should be, and how to make the habit stick."
+title: "How to Make a Video Diary: A Beginner's Guide (2026)"
+description: "How to make a video diary and keep it going: when to record, what to say, how long each entry should be, and how to make the daily habit stick."
 url: "https://videodiary.io/guides/how-to-start-a-video-diary"
 agent:
   instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
@@ -10,11 +10,11 @@ agent:
 generator: scripts/build_agent_files.py
 ---
 
-# How to start a video diary
+# How to make a video diary (and keep it going)
 
-By [Riccardo Carlotto](https://videodiary.io/about) · Updated November 2026
+By [Riccardo Carlotto](https://videodiary.io/about) · Updated December 2026
 
-Starting a video diary sounds simple: point the camera at yourself and talk. It is that simple. The hard part is showing up again tomorrow. This guide gives you a realistic routine for starting a video journal you'll still be keeping six months from now.
+Making a video diary sounds simple: point the camera at yourself and talk. It is that simple. The hard part is showing up again tomorrow. This guide gives you a realistic routine for making a video diary you'll still be keeping six months from now.
 
 ## Why a video diary instead of a notebook?
 
@@ -23,6 +23,8 @@ A written journal keeps your words. A video diary keeps *you*: your voice on a t
 ## Step 1: Anchor it to a moment you already have
 
 Don't schedule journaling like a meeting. Attach it to something that already happens every day: the minute after you get into bed, the walk home, your first coffee. Habits stick when they ride on existing routines. If you need a nudge, set one gentle reminder, not five.
+
+Pick the app before the first entry, too: one that opens straight to the camera, so there's nothing between the reminder and recording. I wrote up [what matters in a video diary app for iPhone](https://videodiary.io/guides/best-video-diary-app-iphone), and there's a [side-by-side of the video journaling apps](https://videodiary.io/guides/best-video-journaling-apps) if you'd rather see the picks.
 
 ## Step 2: Keep entries under two minutes
 
@@ -74,13 +76,13 @@ Video Diary was built around exactly this routine, and removes every excuse betw
 
 ![Recording a video diary entry in the Video Diary app with a daily prompt and mood tracker](https://videodiary.io/assets/screenshot-2.png)
 
-**Quick answer:** To start a video diary, record a short (under two minutes) unedited video of yourself once a day, answering one simple prompt. Tag your mood, save it to a private app, and rewatch your entries once a month.
+**Quick answer:** To make a video diary, record a short (under two minutes) unedited video of yourself once a day, answering one simple prompt. Tag your mood, save it to a private app, and rewatch your entries once a month.
 
 ## Keep reading
 
-- [30 video journal prompts](https://videodiary.io/guides/video-journal-prompts): Prompts for gratitude, growth and ordinary days, so you never face a blank camera.
-- [Benefits of video journaling](https://videodiary.io/guides/benefits-of-video-journaling): What video captures that written journals can't, and what the research says.
-- [One second a day, one movie a year](https://videodiary.io/guides/one-second-a-day-video-journal): How to record a tiny clip every day and turn a year into a film.
+- [30 video diary ideas and prompts](https://videodiary.io/guides/video-journal-prompts): Prompts for gratitude, growth and ordinary days, so you never face a blank camera.
+- [Why keep a video diary](https://videodiary.io/guides/benefits-of-video-journaling): What video captures that written journals can't, and what the research says.
+- [One second a day: the habit and the app](https://videodiary.io/guides/one-second-a-day-video-journal): How to record a tiny clip every day and turn a year into a film.
 
 ## Start your video diary today
 

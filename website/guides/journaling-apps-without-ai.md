@@ -146,7 +146,7 @@ Mostly because of what it does to your writing. A diary is the one place you are
 
 - [Keeping a private video diary](https://videodiary.io/guides/private-video-diary): Why privacy matters for honest journaling, and how to lock your entries down.
 - [Best video journaling apps](https://videodiary.io/guides/best-video-journaling-apps): Six video journaling apps compared on speed, privacy, clip length and price.
-- [How to start a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
+- [How to make a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
 
 ## Start your video diary today
 

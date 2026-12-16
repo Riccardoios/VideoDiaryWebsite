@@ -14,8 +14,8 @@ generator: scripts/build_agent_files.py
 
 How to start a video diary, keep it going, and choose the app to keep it in.
 
-- [How to start a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
-- [Benefits of video journaling](https://videodiary.io/guides/benefits-of-video-journaling): What video captures that written journals can't, and what the research says.
+- [How to make a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
+- [Why keep a video diary](https://videodiary.io/guides/benefits-of-video-journaling): What video captures that written journals can't, and what the research says.
 - [Best video diary app for iPhone](https://videodiary.io/guides/best-video-diary-app-iphone): What actually matters when choosing a video journal app (and what to avoid).
 - [Best video journaling apps](https://videodiary.io/guides/best-video-journaling-apps): Six apps compared on speed, privacy, clip length and price, including where mine loses.
 - [Best video diary apps for iPad](https://videodiary.io/guides/best-video-diary-app-ipad): Six apps with a real iPad version, and the well-known ones still without one.
@@ -27,8 +27,8 @@ How to start a video diary, keep it going, and choose the app to keep it in.
 - [Mood tracker with a video journal](https://videodiary.io/guides/mood-tracker-video-journal): Which mood apps record video, and which one fits how you reflect.
 - [How to back up a video journal](https://videodiary.io/guides/back-up-video-journal): Why your iPhone backup may skip your diary, and how to keep a copy.
 - [1 Second Everyday alternatives](https://videodiary.io/guides/1-second-everyday-alternatives): What 1SE puts behind Pro, six apps that replace it, and who should stay.
-- [One second a day, one movie a year](https://videodiary.io/guides/one-second-a-day-video-journal): How to record a tiny clip every day and turn a year into a film.
-- [30 video journal prompts](https://videodiary.io/guides/video-journal-prompts): Prompts for gratitude, growth and ordinary days, so you never face a blank camera.
+- [One second a day: the habit and the app](https://videodiary.io/guides/one-second-a-day-video-journal): How to record a tiny clip every day and turn a year into a film.
+- [30 video diary ideas and prompts](https://videodiary.io/guides/video-journal-prompts): Prompts for gratitude, growth and ordinary days, so you never face a blank camera.
 - [Keeping a private video diary](https://videodiary.io/guides/private-video-diary): Why privacy matters for honest journaling, and how to lock your entries down.
 - [Video journaling for mental health](https://videodiary.io/guides/video-journaling-for-mental-health): Using the camera to process emotions, track moods, and build self-awareness.
 - [How to make a memory montage](https://videodiary.io/guides/how-to-make-a-memory-montage): Turn your daily clips into one movie without editing a frame.

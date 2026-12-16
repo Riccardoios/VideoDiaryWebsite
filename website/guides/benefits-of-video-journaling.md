@@ -1,5 +1,5 @@
 ---
-title: "7 Benefits of Video Journaling (vs Written Journaling)"
+title: "Why Keep a Video Diary? 7 Benefits of Video Journaling"
 description: "Why journaling on camera captures more than a notebook ever could: memory, emotion, self-awareness, and a habit that's easier to keep."
 url: "https://videodiary.io/guides/benefits-of-video-journaling"
 agent:
@@ -10,9 +10,9 @@ agent:
 generator: scripts/build_agent_files.py
 ---
 
-# 7 benefits of video journaling
+# Why keep a video diary: 7 benefits of video journaling
 
-By [Riccardo Carlotto](https://videodiary.io/about) · Updated November 2026
+By [Riccardo Carlotto](https://videodiary.io/about) · Updated December 2026
 
 Journaling is one of the best-documented self-care habits there is: research on expressive writing links it to lower stress, better emotional processing, and sharper self-awareness. But most people who try a written journal quietly abandon it by February. Video journaling keeps the benefits and fixes the part that makes people quit.
 
@@ -77,7 +77,7 @@ Video Diary is a journaling app designed around the benefits above and nothing e
 
 ## Keep reading
 
-- [How to start a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
+- [How to make a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
 - [Video journaling for mental health](https://videodiary.io/guides/video-journaling-for-mental-health): Using the camera to process emotions, track moods, and build self-awareness.
 - [Best video diary app for iPhone](https://videodiary.io/guides/best-video-diary-app-iphone): What actually matters when choosing a video journal app (and what to avoid).
 

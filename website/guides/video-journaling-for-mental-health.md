@@ -67,8 +67,8 @@ Yes, feeling awkward talking to the camera is normal, and it usually fades withi
 
 ## Keep reading
 
-- [30 video journal prompts](https://videodiary.io/guides/video-journal-prompts): Prompts for gratitude, growth and ordinary days, so you never face a blank camera.
-- [Benefits of video journaling](https://videodiary.io/guides/benefits-of-video-journaling): What video captures that written journals can't, and what the research says.
+- [30 video diary ideas and prompts](https://videodiary.io/guides/video-journal-prompts): Prompts for gratitude, growth and ordinary days, so you never face a blank camera.
+- [Why keep a video diary](https://videodiary.io/guides/benefits-of-video-journaling): What video captures that written journals can't, and what the research says.
 - [Keeping a private video diary](https://videodiary.io/guides/private-video-diary): Why privacy matters for honest journaling, and how to lock your entries down.
 
 ## Start your video diary today

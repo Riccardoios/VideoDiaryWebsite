@@ -80,7 +80,7 @@ Video Diary's App Store description says "private by design," and here's what th
 ## Keep reading
 
 - [Best video diary app for iPhone](https://videodiary.io/guides/best-video-diary-app-iphone): What actually matters when choosing a video journal app (and what to avoid).
-- [How to start a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
+- [How to make a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
 - [Video journaling for mental health](https://videodiary.io/guides/video-journaling-for-mental-health): Using the camera to process emotions, track moods, and build self-awareness.
 
 ## Start your video diary today

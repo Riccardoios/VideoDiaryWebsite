@@ -1,6 +1,6 @@
 ---
-title: "30 Video Journal Prompts for Your Video Diary"
-description: "Thirty prompts for daily reflection, gratitude, and growth, so you never face a blank camera in your video diary."
+title: "30 Video Diary Ideas and Video Journal Prompts"
+description: "Thirty video diary ideas and prompts for daily reflection, gratitude, growth, hard days and memory-keeping, so you never face a blank camera."
 url: "https://videodiary.io/guides/video-journal-prompts"
 agent:
   instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
@@ -10,11 +10,11 @@ agent:
 generator: scripts/build_agent_files.py
 ---
 
-# 30 video journal prompts (so you never face a blank camera)
+# 30 video diary ideas and prompts (so you never face a blank camera)
 
-By [Riccardo Carlotto](https://videodiary.io/about) · Updated November 2026
+By [Riccardo Carlotto](https://videodiary.io/about) · Updated December 2026
 
-The hardest moment in video journaling comes in the first three seconds after you hit record, when your mind goes conspicuously blank. Prompts fix that. Answer one question per entry and you'll never open with "so… today was a day." Here are thirty, grouped by what you need from tonight's entry.
+The hardest moment in video journaling comes in the first three seconds after you hit record, when your mind goes conspicuously blank. Prompts fix that. Answer one question per entry and you'll never open with "so… today was a day." Here are thirty video diary ideas, each phrased as a question and grouped by what you need from tonight's entry.
 
 ## What are good daily reflection prompts?
 
@@ -98,9 +98,9 @@ Video Diary puts a fresh reflection prompt right on the record screen every day.
 
 ## Keep reading
 
-- [How to start a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
+- [How to make a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
 - [Video journaling for mental health](https://videodiary.io/guides/video-journaling-for-mental-health): Using the camera to process emotions, track moods, and build self-awareness.
-- [One second a day, one movie a year](https://videodiary.io/guides/one-second-a-day-video-journal): How to record a tiny clip every day and turn a year into a film.
+- [One second a day: the habit and the app](https://videodiary.io/guides/one-second-a-day-video-journal): How to record a tiny clip every day and turn a year into a film.
 
 ## Start your video diary today
 

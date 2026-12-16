@@ -103,7 +103,7 @@ Day One's pricing on the US store (see its [plans page](https://dayoneapp.com/pl
 
 Apple's own Journal app is free, on your phone already, and holds 4.8 stars from over 300,000 ratings. It suggests entries based on your photos, workouts and music, which makes a good prompt engine, and it locks with Face ID.
 
-**Where it loses:** it's text-first with media attached, iPhone-only, and there's no way to turn a year of entries into a film. As a video diary it's a workaround, not a solution.
+**Where it loses:** it's text-first with media attached, iPhone-only, and there's no way to turn a year of entries into a film. As a video diary it's a workaround, not a solution. I go through [where Apple Journal falls short for video journaling](https://videodiary.io/guides/apple-journal-video-journaling) in more detail.
 
 ## Do you want a film or a diary?
 

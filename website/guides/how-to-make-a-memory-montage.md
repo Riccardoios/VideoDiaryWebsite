@@ -12,9 +12,9 @@ generator: scripts/build_agent_files.py
 
 # How to make a memory montage from your daily videos
 
-By [Riccardo Carlotto](https://videodiary.io/about) · Updated November 2026
+By [Riccardo Carlotto](https://videodiary.io/about) · Updated December 2026
 
-A memory montage (dozens of short, real clips from your life stitched into one film) is the most rewatchable thing you'll make. Not the polished vacation edit: the montage of ordinary Tuesdays, bad-hair mornings, and friends mid-laugh. Here's how to make one, from the recording habit to the final movie, without touching a video editor.
+A memory montage is a short film made by stitching together dozens of brief, real clips from your life, usually one per day, so a month or a year plays back in a few minutes. It's the most rewatchable thing you'll make. Not the polished vacation edit: the montage of ordinary Tuesdays, bad-hair mornings, and friends mid-laugh. Here's how to make one, from the recording habit to the final movie, without touching a video editor.
 
 ## Why do memory montages hit so hard?
 
@@ -71,8 +71,8 @@ Video Diary has the whole pipeline built in:
 
 ## Keep reading
 
-- [One second a day, one movie a year](https://videodiary.io/guides/one-second-a-day-video-journal): How to record a tiny clip every day and turn a year into a film.
-- [How to start a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
+- [One second a day: the habit and the app](https://videodiary.io/guides/one-second-a-day-video-journal): How to record a tiny clip every day and turn a year into a film.
+- [How to make a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
 - [Best video diary app for iPhone](https://videodiary.io/guides/best-video-diary-app-iphone): What actually matters when choosing a video journal app (and what to avoid).
 
 ## Start your video diary today
