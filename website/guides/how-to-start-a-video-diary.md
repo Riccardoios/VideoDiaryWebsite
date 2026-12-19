@@ -1,6 +1,6 @@
 ---
 title: "How to Make a Video Diary: A Beginner's Guide (2026)"
-description: "How to make a video diary and keep it going: when to record, what to say, how long each entry should be, and how to make the daily habit stick."
+description: "How to make a video diary on iPhone as a beginner: what to say, how long to record, how to start a diary vlog, and how to keep the daily habit going."
 url: "https://videodiary.io/guides/how-to-start-a-video-diary"
 agent:
   instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
@@ -14,7 +14,23 @@ generator: scripts/build_agent_files.py
 
 By [Riccardo Carlotto](https://videodiary.io/about) · Updated December 2026
 
-Making a video diary sounds simple: point the camera at yourself and talk. It is that simple. The hard part is showing up again tomorrow. This guide gives you a realistic routine for making a video diary you'll still be keeping six months from now.
+**Quick answer:** To make a video diary on iPhone, open a video diary app, turn the camera on yourself, and talk for 30 seconds to two minutes about one thing from your day. Don't edit it. Save it under today's date, add your mood, and record again tomorrow. Once a month, rewatch a few entries.
+
+The recording is the easy part. The hard part is showing up again tomorrow, so most of this guide is a routine you can still be keeping six months from now.
+
+## How do you make a video diary on iPhone for beginners?
+
+If you've never made a video diary, your first entry on an iPhone takes about two minutes:
+
+1. **Pick where entries will live.** A video diary app files each one under its date. The Camera app works too, but your entries get mixed in with every other video you shoot.
+2. **Prop the phone up or hold it at arm's length.** Use the front camera and face a window or a lamp.
+3. **Answer one question out loud.** "What made today different?" is enough for a first entry.
+4. **Stop before two minutes.** Keep the first take, even if you stumbled.
+5. **Set one reminder** for the same time tomorrow.
+
+## How do you start a diary vlog as a beginner?
+
+To start a diary vlog, record a private video diary first and publish from it later. Film one short entry a day for two weeks without posting anything. Then pick the two or three clips you'd be happy for a stranger to see, cut them together, and post that. A diary vlog has an audience and a video diary doesn't, so decide which one you're recording before you press the button. In Video Diary, the app I make, entries stay private and you can export any clip for free, but there's no editor and no way to post from the app.
 
 ## Why a video diary instead of a notebook?
 
@@ -75,8 +91,6 @@ Video Diary was built around exactly this routine, and removes every excuse betw
 [Download Video Diary free on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8) and record your first entry tonight. Future you is already grateful.
 
 ![Recording a video diary entry in the Video Diary app with a daily prompt and mood tracker](https://videodiary.io/assets/screenshot-2.png)
-
-**Quick answer:** To make a video diary, record a short (under two minutes) unedited video of yourself once a day, answering one simple prompt. Tag your mood, save it to a private app, and rewatch your entries once a month.
 
 ## Keep reading
 

@@ -54,7 +54,7 @@ A daily video journal that looks like a diary, not a social network. It's hand-d
 
 ## How Video Diary works
 
-Three steps. There's no onboarding to sit through and no AI assistant asking how you feel.
+Making a video diary on your iPhone takes three steps, with no onboarding and no AI assistant asking how you feel. New to it? Here's [how to make a video diary on iPhone](https://videodiary.io/guides/how-to-start-a-video-diary) and keep it going.
 
 ### Open & record
 

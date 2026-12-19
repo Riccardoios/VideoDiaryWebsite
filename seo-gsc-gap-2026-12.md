@@ -88,3 +88,19 @@ About 50 one-impression queries at positions 1–5 read like follow-up turns in 
 3. Write the diary-vlog page (A).
 4. Optionally write "What is a video diary" (B).
 5. Re-export Search Console in late January 2027 and compare against this file.
+
+## 5. Long questions (8+ words), 2026-12-19
+
+Performance report, 16 months, Query filter "Custom (regex)" `^(?:\S+\s+){7,}\S+$`. It returned 7 queries: 59 impressions, 1 click, average position 5.9. Two are one-impression noise.
+
+| Query | Impr. | Clicks | Pos | Ranking page | Done |
+|---|---|---|---|---|---|
+| how to make a video diary on iphone | 16 | 1 | 6.4 | homepage (15 impr.), `how-to-start-a-video-diary` (2 impr., the 1 click) | Answered at the top of the guide. The homepage "How it works" intro now says it and links to the guide. |
+| how to make a video diary for beginners | 16 | 0 | 8.1 | `how-to-start-a-video-diary` | Five-step H2 right after the quick answer |
+| what's the best alternative to 1 second everyday | 11 | 0 | 6.1 | `1-second-everyday-alternatives` | Quick answer moved to the first line and reworded to name one pick per need |
+| how to start a diary vlog for beginners | 6 | 0 | 6.0 | `how-to-start-a-video-diary` | Own H2 near the top. Covers "how to start a diary vlog" too (38 impr., pos 11.2). |
+| what are the best tools for video diary studies with in-the-moment prompts? | 8 | 0 | 1.0 | `mood-tracker-video-journal`, `video-journal-prompts` | Skipped: UX researchers, not app buyers |
+
+Compare these rows in the late-January export. If the diary-vlog rows climb without clicks, write the separate page (section 3A) and move the vlog section there.
+
+**Generative AI report** (Performance > Generative AI, beta): 265 clicks and 3.11k impressions since launch, CTR 8.5%, rising since September. Top pages: homepage 215 clicks, `1-second-everyday-alternatives` 26, `video-journal-prompts` 5. It doesn't list queries.

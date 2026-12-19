@@ -14,9 +14,9 @@ generator: scripts/build_agent_files.py
 
 By [Riccardo Carlotto](https://videodiary.io/about) · Updated December 2026
 
-The best 1 Second Everyday alternatives are One Second: Daily Movie Diary if you want the same format bought outright, Leap Second for the most generous free tier, Video Diary if you want to talk rather than clip, One Second Diary on Android, and Day One or Apple Journal if you mostly write. Most people go looking because of the watermark on exports, the ten-second ceiling on clips, or the $49.99 a year 1SE Pro costs to lift either. Switching fixes all three. But some of these alternatives solve a slightly different problem than the one 1SE is built for, and if a one-second-a-day film is what you want, 1SE is still very good at it.
+**Quick answer:** The best alternative to 1 Second Everyday is **One Second: Daily Movie Diary** if you want the same one-second film without a subscription, because it sells its unlocks outright. If you'd rather talk to the camera than clip a moment, it's **Video Diary** (the app I make): free to record on iPhone and iPad, with no watermark and no clip-length limit. The best free alternative on Android is **One Second Diary**, which is open source.
 
-**Quick answer:** If you want to talk to the camera each day rather than clip a moment, **Video Diary** is the closest alternative on iPhone: free to record, no watermark, no clip-length limit, and nothing leaves your device. If you want the same one-second mashup without a subscription, **One Second: Daily Movie Diary** sells its unlocks outright. On Android, **One Second Diary** is free and open source. If you'd rather write and attach the occasional video, use **Day One** or the free **Apple Journal**.
+Three more are worth a look: Leap Second for its free tier, and Day One or Apple Journal if you mostly write. Most people go looking because of the watermark on exports, the ten-second ceiling on clips, or the $49.99 a year 1SE Pro costs. Some of these apps solve a slightly different problem than the one 1SE is built for, though, and if a one-second-a-day film is what you want, 1SE is still very good at it.
 
 ## Which 1 Second Everyday alternative fits you?
 
@@ -57,7 +57,7 @@ If your goal is a highlight reel (a year compressed into four minutes, set to mu
 
 Video Diary is the app I make, so read the criticism and discount the praise. Video Diary opens directly on the camera, one tap from home screen to recording, with no account, no onboarding and no feed. Entries land on a calendar with an optional mood and a written note, and the montage maker stitches them into one film. There's no cap on entry length and no watermark on what comes out. Nothing is transcribed, summarized or sent to a model; entries stay on your device or your own iCloud.
 
-Recording is free, permanently. Premium ($6.99/week or $44.99/year on the US store) adds colour palettes, fonts, Face ID lock and iCloud backup. It runs on iPhone and iPad, and holds 4.5 stars from 30 ratings. That's a small enough base that you should weigh it accordingly rather than treat it as proof.
+Recording is free, permanently. Premium ($6.99/week or $44.99/year on the US store) adds colour palettes, fonts, Face ID lock and iCloud backup. It runs on iPhone and iPad, and holds 4.4 stars from 47 ratings. That's a small enough base that you should weigh it accordingly rather than treat it as proof.
 
 **Where it loses:** no Android and no web version. No smart-fill and no music library, so the montage is plainer than 1SE's. And because nothing is transcribed, you can search your written notes but not your spoken words.
 
@@ -128,7 +128,7 @@ A one-second film and a spoken video diary feel similar for the first week and d
 
 Video Diary opens on the camera and lets you talk for as long as the thought takes. No account, no feed, no AI, no watermark. Entries land on a calendar with a mood and a note, and the montage maker turns them into one film whenever you want to watch the year back.
 
-Free for daily journaling, on iPhone, Mac and Vision Pro. [Try Video Diary free](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=1-second-everyday-alternatives&mt=8). If what you wanted was the highlight reel, keep 1SE. I'd rather you kept journaling than switched.
+Free for daily journaling, on iPhone and iPad. [Try Video Diary free](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=1-second-everyday-alternatives&mt=8). If what you wanted was the highlight reel, keep 1SE. I'd rather you kept journaling than switched.
 
 ![Video Diary calendar view on iPhone showing a thumbnail from each day's video journal entry](https://videodiary.io/assets/screenshot-1.png)
 
