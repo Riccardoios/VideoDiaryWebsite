@@ -15,6 +15,8 @@ generator: scripts/build_agent_files.py
 How to start a video diary, keep it going, and choose the app to keep it in.
 
 - [How to make a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
+- [27 New Year's resolution ideas for 2027](https://videodiary.io/guides/new-years-resolution-ideas): Each one worded so you can keep it, with a short clip to film.
+- [New year diary: paper, app or video?](https://videodiary.io/guides/new-year-diary): Four kinds of diary for 2027 compared, and what to put in the first entry.
 - [Why keep a video diary](https://videodiary.io/guides/benefits-of-video-journaling): What video captures that written journals can't, and what the research says.
 - [Best video diary app for iPhone](https://videodiary.io/guides/best-video-diary-app-iphone): What actually matters when choosing a video journal app (and what to avoid).
 - [Best video journaling apps](https://videodiary.io/guides/best-video-journaling-apps): Six apps compared on speed, privacy, clip length and price, including where mine loses.

@@ -27,42 +27,42 @@ The hardest moment in video journaling comes in the first three seconds after yo
 
 ## Gratitude prompts
 
-1. What brings you comfort today?
-2. Who made your day slightly better, and do they know?
-3. What's something ordinary you'd miss if it vanished?
-4. What did your past self do that today-you is thankful for?
-5. What's working in your life right now?
+7. What brings you comfort today?
+8. Who made your day slightly better, and do they know?
+9. What's something ordinary you'd miss if it vanished?
+10. What did your past self do that today-you is thankful for?
+11. What's working in your life right now?
 
 ## Growth & self-awareness prompts
 
-1. What are you avoiding, and what's it costing you?
-2. What would you do this week if nobody could judge it?
-3. What's a belief you've quietly changed your mind about?
-4. Where did you act like the person you want to be today?
-5. What advice do you keep giving others but not taking?
-6. What's the kindest true thing you can say about yourself right now?
+12. What are you avoiding, and what's it costing you?
+13. What would you do this week if nobody could judge it?
+14. What's a belief you've quietly changed your mind about?
+15. Where did you act like the person you want to be today?
+16. What advice do you keep giving others but not taking?
+17. What's the kindest true thing you can say about yourself right now?
 
 ## Memory-keeping prompts
 
-1. Describe your current everyday routine, the stuff that feels too boring to record.
-2. Show the room you're in and say what happens here.
-3. What does this season of your life smell, sound, and feel like?
-4. Tell the story of your week like you're catching up an old friend.
-5. What's something about right now that future-you won't believe?
+18. Describe your current everyday routine, the stuff that feels too boring to record.
+19. Show the room you're in and say what happens here.
+20. What does this season of your life smell, sound, and feel like?
+21. Tell the story of your week like you're catching up an old friend.
+22. What's something about right now that future-you won't believe?
 
 ## What can you say in a video diary on a hard day?
 
-1. Say the thing out loud. Just once. No fixing it yet.
-2. What's the worry, and what's the evidence for and against it?
-3. What would you tell a friend who felt exactly like this?
-4. What's one thing that's still okay, even today?
+23. Say the thing out loud. Just once. No fixing it yet.
+24. What's the worry, and what's the evidence for and against it?
+25. What would you tell a friend who felt exactly like this?
+26. What's one thing that's still okay, even today?
 
 ## Fun ones
 
-1. Rate your day 1–10 and defend the score like a critic.
-2. What's your current tiny obsession?
-3. Predict something about next month, then check back later.
-4. Re-introduce yourself to your future self in 30 seconds.
+27. Rate your day 1–10 and defend the score like a critic.
+28. What's your current tiny obsession?
+29. Predict something about next month, then check back later.
+30. Re-introduce yourself to your future self in 30 seconds.
 
 ## How do you use video journal prompts well?
 
@@ -82,7 +82,7 @@ The best time to answer a video journal prompt is the end of the day, when the d
 
 ## Should you rewatch your answers?
 
-Yes, rewatch your answers to video journal prompts once a month. Answering the same kind of prompt again and again shows you how your answers change. What you were grateful for in January, and what you were avoiding in March, says more about the year than any single entry.
+Yes, rewatch your answers to video journal prompts once a month. Answering the same kind of prompt again and again shows you how your answers change. What you were grateful for in January, and what you were avoiding in March, says more about the year than any single entry. If one of those answers turns into a goal, these [New Year's resolution ideas](https://videodiary.io/guides/new-years-resolution-ideas) each come with a clip to film.
 
 ## What if a prompt doesn't fit today?
 

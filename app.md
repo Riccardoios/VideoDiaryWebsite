@@ -14,9 +14,9 @@
 | Developer | Riccardo Carlotto | — |
 | Category | Lifestyle (secondary: Photo & Video) | 2026-08-01 |
 | Price | Free (with optional Premium subscription) | 2026-08-01 |
-| Rating | 4.3 ★ (46 ratings, US storefront) | 2026-12-07 |
+| Rating | 4.4 ★ (47 ratings, US storefront) | 2026-12-22 |
 | Age rating | 4+ | 2026-07-14 |
-| Current version | 2.29 (released 2026-12-02) | 2026-12-07 |
+| Current version | 2.30 (released 2026-12-09) | 2026-12-22 |
 | First released | 2022-01-22 | — |
 | Size | ~102 MB | 2026-07-14 |
 | Compatibility | iPhone and iPad (official iPad support confirmed 2026-11-22), iPhone iOS 17.6+, Apple Silicon Mac (macOS 14.6+), Apple Vision Pro (visionOS 1.3+) | 2026-08-01 |
@@ -139,6 +139,10 @@ Original URLs (mzstatic; append `/1284x2790bb.png` for full size):
 | 10 | `guides/best-video-diary-app-ipad.html` | best video diary apps for iPad | video diary app iPad support, iPadOS video journal, 1 Second Everyday on iPad | Records at a desk or on a tablet; checking which apps have a real iPad version |
 | 11 | `guides/talk-to-camera-journal-app.html` | private video journaling apps to talk to the camera | talk to camera to process feelings, vent on camera app, local storage video journal | Wants to vent out loud in private; deciding between no-AI and AI-reply apps |
 | 12 | `guides/free-video-diary-app-iphone.html` | free video diary app for iPhone no subscription | free video journal app iOS, video diary one-time purchase | Price-led; wants to know what stays free |
+| 13 | `guides/new-years-resolution-ideas.html` | new year's resolution ideas | new year goals, fun new year's resolutions, how to keep a new year's resolution | Wants a resolution to pick; the filming angle is what brings in the app |
+| 14 | `guides/new-year-diary.html` | new year diary (2027) | start a diary in the new year, what to write in a new year diary, digital diary 2027 | Choosing what kind of diary to start in January |
+
+Rows 13 and 14 were added on 2026-12-22 from the New Year keyword check below. Refresh both every December: the slugs carry no year, the titles do.
 
 Rows 10 to 12 were added on 2026-12-07 from the ChatGPT query capture below. Each uses its slug as the App Store campaign token (`ct=`). The six guides published between 2026-09-11 and 2026-11-22 are not in this table yet.
 
@@ -158,6 +162,30 @@ Rows 10 to 12 were added on 2026-12-07 from the ChatGPT query capture below. Eac
 - Open Graph + Twitter cards with og-image.
 - Descriptive, keyword-bearing image alt text; explicit width/height; lazy loading below the fold.
 - Internal linking: FAQ → guides ("Learn more"), guides cross-link 3 related guides, all guides link home + App Store.
+
+---
+
+# New Year keyword demand (Google Trends, checked 2026-12-22)
+
+US web search, weekly data, December and January of the last five seasons added up. Rescaled so that "new year's resolution ideas" = 100. These are relative numbers, not search volumes, and Trends matches loosely (any query containing all the words), so treat gaps under about 2x as noise.
+
+| Keyword | Index | Note |
+|---|---|---|
+| new year goals | 595 | Rising every season; mostly lists and templates |
+| year in review video | 234 | Most of it from last season's spike. `how-to-make-a-memory-montage` owns this intent |
+| diary 2026 | 205 | Paper planner shopping; out of reach |
+| **new year's resolution ideas** | **100** | Steady for five seasons. Row 13 |
+| start a diary | 63 | Year-round, so only partly a New Year query |
+| year recap video | 39 | Same intent as "year in review video" |
+| **new year diary** | **26** | About twice as strong worldwide. Row 14 |
+| new year journal prompts | 12 | Peaks on 31 December |
+| fun new year's resolutions | 10 | An H3 in row 13 |
+| new year's resolution list | 9 | |
+| new year's resolution app | 3 | Best intent of the set, almost no demand |
+| how to keep new year's resolutions | 2 | |
+| new year's resolution journal | 0 | Below the reporting floor |
+
+"New year journal" looked large, but it also matches Wall Street Journal queries, so it was left out. "New year new diary" is a Google autocomplete suggestion with no measurable volume. Demand peaks between 31 December and 1 January and is gone by February.
 
 ---
 

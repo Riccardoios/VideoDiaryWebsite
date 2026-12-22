@@ -64,7 +64,7 @@ This is the step people skip, and it's where the whole practice pays off. Once a
 
 ## What should I say in my first video diary entry?
 
-In your first video diary entry, say where you are, how today went, and why you're starting. That's enough. Thirty seconds that begin "It's Tuesday, I'm on the sofa, and I want to remember what this year felt like" will mean more to you in twelve months than any polished introduction. Don't explain the project to an imaginary viewer. Talk to the version of you who'll watch this in a year.
+In your first video diary entry, say where you are, how today went, and why you're starting. That's enough. Thirty seconds that begin "It's Tuesday, I'm on the sofa, and I want to remember what this year felt like" will mean more to you in twelve months than any polished introduction. Don't explain the project to an imaginary viewer. Talk to the version of you who'll watch this in a year. Starting around 1 January? Here are [eight questions for a new year diary](https://videodiary.io/guides/new-year-diary).
 
 ## What if I miss a day?
 

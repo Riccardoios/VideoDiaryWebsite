@@ -305,7 +305,7 @@ class Converter:
         lines = []
         items = items if items is not None else [c for c in node.children if isinstance(c, Node) and c.tag == "li"]
         indent = "   " * depth
-        for n, li in enumerate(items, 1):
+        for n, li in enumerate(items, int(node.attrs.get("start") or 1)):
             marker = f"{n}." if ordered else "-"
             inline_nodes: list[Node | str] = []
             nested: list[str] = []
