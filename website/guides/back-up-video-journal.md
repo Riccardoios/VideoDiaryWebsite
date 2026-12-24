@@ -127,7 +127,7 @@ Whatever wasn't copied off the phone is gone. If your app had its own cloud back
 ## Keep reading
 
 - [Keeping it between you and the camera](https://videodiary.io/guides/private-video-diary): What a video diary app needs before you trust it with honest entries.
-- [Turn the clips into a film](https://videodiary.io/guides/how-to-make-a-memory-montage): How to make a montage of your year from daily videos.
+- [How to make a year in review video](https://videodiary.io/guides/how-to-make-a-memory-montage): Free ways to do it on iPhone, which clips to pick, and how long to make it.
 - [Choosing the app in the first place](https://videodiary.io/guides/best-video-journaling-apps): Six video journaling apps compared on speed, privacy and price.
 
 ## Start your video diary today

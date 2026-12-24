@@ -134,7 +134,7 @@ Yes, if you keep it small. It's something you do, it takes about a minute, and a
 ## Keep reading
 
 - [Paper, app or video diary?](https://videodiary.io/guides/new-year-diary): Four kinds of diary for 2027, and which one you'd still be keeping in March.
-- [Make a film of your year](https://videodiary.io/guides/how-to-make-a-memory-montage): How to go from a pile of short clips to one movie.
+- [How to make a year in review video](https://videodiary.io/guides/how-to-make-a-memory-montage): Free ways to do it on iPhone, which clips to pick, and how long to make it.
 - [The one-second-a-day project](https://videodiary.io/guides/one-second-a-day-video-journal): A smaller daily habit, and the apps that stitch it together.
 
 ## Start your video diary today

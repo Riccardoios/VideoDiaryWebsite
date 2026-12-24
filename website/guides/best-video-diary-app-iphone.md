@@ -76,7 +76,7 @@ It holds a 4.5★ rating on the App Store, and it does one thing well: video jou
 
 - [How to make a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
 - [Keeping a private video diary](https://videodiary.io/guides/private-video-diary): Why privacy matters for honest journaling, and how to lock your entries down.
-- [How to make a memory montage](https://videodiary.io/guides/how-to-make-a-memory-montage): Turn your daily clips into one movie without editing a frame.
+- [How to make a year in review video](https://videodiary.io/guides/how-to-make-a-memory-montage): Free ways to do it on iPhone, which clips to pick, and how long to make it.
 
 ## Start your video diary today
 

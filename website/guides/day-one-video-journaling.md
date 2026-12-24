@@ -117,7 +117,7 @@ It's one of the better ones. End-to-end encryption is included on every plan, in
 
 - [Video journaling apps, compared](https://videodiary.io/guides/best-video-journaling-apps): Six apps tested on speed to record, privacy, clip length and price.
 - [The free option on your iPhone](https://videodiary.io/guides/apple-journal-video-journaling): Whether Apple Journal holds up as a daily video diary.
-- [Turn your days into a film](https://videodiary.io/guides/how-to-make-a-memory-montage): How to go from a year of daily clips to one watchable movie.
+- [How to make a year in review video](https://videodiary.io/guides/how-to-make-a-memory-montage): Free ways to do it on iPhone, which clips to pick, and how long to make it.
 
 ## Start your video diary today
 

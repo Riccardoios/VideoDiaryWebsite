@@ -1,6 +1,6 @@
 ---
-title: "How to Make a Memory Montage from Your Daily Videos"
-description: "Turn everyday clips into one movie of memories: what to record, how to stay consistent, and how to auto-combine your videos into a montage."
+title: "How to Make a Year in Review Video on iPhone (Free)"
+description: "Make a year in review video on iPhone for free with Photos or iMovie: which clips to pick, how long to make it, and what to film so 2027 is easier."
 url: "https://videodiary.io/guides/how-to-make-a-memory-montage"
 agent:
   instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
@@ -10,64 +10,86 @@ agent:
 generator: scripts/build_agent_files.py
 ---
 
-# How to make a memory montage from your daily videos
+# How to make a year in review video on iPhone
 
 By [Riccardo Carlotto](https://videodiary.io/about) · Updated December 2026
 
-A memory montage is a short film made by stitching together dozens of brief, real clips from your life, usually one per day, so a month or a year plays back in a few minutes. It's the most rewatchable thing you'll make. Not the polished vacation edit: the montage of ordinary Tuesdays, bad-hair mornings, and friends mid-laugh. Here's how to make one, from the recording habit to the final movie, without touching a video editor.
+**Quick answer:** To make a year in review video on iPhone for free, put this year's clips in one album in Photos. Then open iMovie, start a **Magic Movie**, choose that album and tap **Create Magic Movie**. iMovie joins everything in date order and adds titles, transitions and music. If you want it done in a minute, open the album in Photos and press play instead: any album can be watched as a memory movie.
 
-## Why do memory montages hit so hard?
+Most people think of this film in the last week of December, with a camera roll full of screenshots. This guide starts there, with the clips you already have. The end covers what to film from January so that next year's takes less work.
 
-Memory montages hit hard because they pack dozens of separate days into a few minutes. Photos freeze a moment; a montage replays a *season of your life* at high density. Sixty clips in three minutes means your brain gets hit with sixty distinct memories: the apartment you moved out of, the song that was everywhere, the person you hadn't met yet in January. It's the closest thing to time travel a phone can produce.
+## Which app should you use for a year in review video?
 
-## Step 1: Record short clips, consistently
+Use iMovie if you want to choose the clips, Photos if you want it made for you, and a diary app if you've been recording all year.
 
-The montage is made months before you generate it, one small clip at a time. A few seconds most days is plenty. Capture ordinary things on purpose: your street, your desk, dinner cooking. (The [one-second-a-day method](https://videodiary.io/guides/one-second-a-day-video-journal) is the classic version of this habit.)
+|  | Photos | iMovie | Google Photos | Video Diary |
+| --- | --- | --- | --- | --- |
+| Best if you | Want it in a minute | Want to pick the clips | Already back up there | Recorded entries this year |
+| What it makes | A memory movie from an album | A Magic Movie from an album | A yearly Recap | A montage of your entries |
+| Clip order | Chosen for you, and you can change it | By date, if you use a whole album | Chosen for you | The order you tap them |
+| Music | Added | Added | Separate video maker adds it | None, just your own sound |
+| You need | An iPhone | iOS 27 | Backup and Face Groups on | iOS 17.6 |
+| Cost | Free | Free | Free | Free |
 
-## Step 2: Keep clips in one organized place
+Checked on 24 December 2026 against [Apple's Photos guide](https://support.apple.com/guide/iphone/iphee2ee53fe/ios), [Apple's iMovie guide](https://support.apple.com/guide/imovie-iphone/create-a-magic-movie-project-kna6ccbb607f/ios) and [Google Photos Help](https://support.google.com/photos/answer/15706520).
 
-The camera roll is where montages go to die. Your daily clips drown between screenshots and memes, and assembling them later becomes an archaeology project. Keep diary clips in a dedicated app that pins each one to its date on a calendar. Organization you don't have to do is the only kind that happens.
+## How do I make a year in review video on iPhone for free?
 
-## Step 3: Should you make a monthly or a yearly montage?
+Make an album, let iMovie join it, then trim. Choosing the clips takes the longest, so do that part first.
 
-Make both, because the same habit feeds both. **Monthly montages** are a quick lift: thirty clips, a minute long, right for a Sunday evening. **Yearly montages** are the keepsake: the film of your year, watched every December for the rest of your life.
+1. **Put the year's clips in one album.** In Photos, make an album called 2026 and add clips from January onwards. 40 to 60 is enough. Fifty clips at three seconds each is a film of two and a half minutes.
+2. **Cover every month.** Take three or four clips from each month before you add extras. Otherwise the holiday in August fills half the film.
+3. **Create the Magic Movie.** In iMovie, tap Start New Project, then Magic Movie. Tap your album, then Create Magic Movie. Everything in the album goes in, in chronological order.
+4. **Cut the long clips down.** Trim anything that drags to about three seconds. The laugh is worth keeping. The ten seconds before it usually aren't.
+5. **Share the video, and keep the clips.** Next year you may want a different film from the same days, and you can only make it if the originals still exist.
 
-## Step 4: Let the app assemble it
+## Can iPhone make a year in review video for you?
 
-Manual editing is why most people make exactly one montage and never repeat it. A built-in montage maker takes the clips in chronological order and renders the movie for you, which turns a two-hour project into a single tap.
+Yes. Open your 2026 album in the Photos app and tap play, and it runs as a memory movie set to music. Tap the screen, then Customize, to change the song, the look or the length. A shorter length leaves some of your photos and videos out, so watch it once before you send it to anyone.
 
-## Step 5: Save it, rewatch it, repeat
+On an iPhone 15 Pro or later with Apple Intelligence, you can skip the album. In Photos, tap Collections, then Memories, then Create, and type something like "our year in 2026". It picks the photos and videos for you.
 
-Keep your montages next to the diary itself. Rewatching them is what keeps the daily recording habit alive: every time you watch a finished month, tomorrow's clip stops feeling like a chore and starts feeling like a deposit.
+Google Photos makes a yearly Recap too, if you had backup and Face Groups turned on and took enough photos. **Save it before New Year.** Google keeps it in Collections through December, and after that you only have it if you saved it yourself.
 
-## How long should each clip be in a memory montage?
+## How do I turn a video diary into a year in review?
 
-Each clip in a memory montage works best at one to three seconds. A month of daily clips at two seconds each makes a one-minute film, and a year makes about twelve minutes. Longer clips are fine for a monthly montage you watch alone. For a yearly film you'll show someone else, shorter is kinder. If your diary entries are long, the montage doesn't need all of each one, just enough to bring the day back.
+If you've recorded entries in Video Diary, the app I make, the clips are already dated and separate from your camera roll. In the Gallery tab, tap **Create Montage** and tap the entries you want. Each one gets a number, and the film plays in that order. The gallery shows the newest entries first, so scroll down and start with January. Then tap Done.
 
-## Can I make a montage from videos already on my phone?
+It has limits. Entries are joined at full length with their own sound, and the app doesn't trim them or add titles or music. For a yearly film, pick your short entries, or one a week. Fifty-two entries of five seconds run for a little over four minutes. If you want a soundtrack, share the montage and finish it in iMovie.
 
-Yes, you can make a montage from videos already on your phone. On iPhone, Apple's iMovie lets you pick clips from Photos, trim each one and put them in order. It works, but expect an evening of work for a year's worth of clips, because you're the one choosing, trimming and ordering every clip. Recording into a diary app from the start saves that evening, because the clips are already dated and in order.
+![The Video Diary gallery on iPhone while a montage of daily videos is being created](https://videodiary.io/assets/screenshot-3.png)
 
-## What makes a memory montage worth rewatching?
+## What should you put in a year in review video?
 
-A memory montage is worth rewatching when it's full of ordinary days as well as highlights. Birthdays and holidays are already in your camera roll. What you can't get back is the Tuesday commute, the old kitchen, the friend you saw every week that year. Record those, keep the clips in date order, and the film tells the story of the year without you editing anything.
+Put in more ordinary days than you think you need. You already have the birthdays. These are the clips people forget to look for:
 
-## How do I keep my montage safe?
+- **The same place in different months.** Your street in January, May and October.
+- **Voices.** Someone calling you for dinner, or a friend telling the story they always tell.
+- **Things that ended.** The old kitchen, the last week in a job, the car you sold.
+- **A plain Tuesday.** The commute, your desk, whatever was on the stove.
+- **You, talking.** Film yourself answering one question today: what do you want to remember about 2026? Put it last.
 
-Keep both the finished montage and the original clips, and store a copy off your phone. A montage is an edit. Next year you may want a different film from the same days, and you can only make it if the clips still exist. Our guide to [backing up a video journal](https://videodiary.io/guides/back-up-video-journal) has a simple monthly routine.
+If you go blank on that last one, these [video diary prompts](https://videodiary.io/guides/video-journal-prompts) have shorter questions to start with.
 
-## Making montages with Video Diary
+## How long should a year in review video be?
 
-Video Diary has the whole pipeline built in:
+Keep it to two to four minutes if other people will watch it. Five clips a month at three seconds each comes to exactly three minutes. A film made only for you can be longer. One two-second clip for every day of the year runs for about twelve minutes.
 
-- **Daily clips, organized automatically:** every video you record lands on its calendar day, so your raw material collects itself.
-- **One-tap montage maker:** open the Gallery tab and hit *Create Montage*. The app combines your daily videos into one movie, with a progress indicator while it renders.
-- **Montages live beside your diary** in their own Gallery filter, ready to rewatch anytime.
-- **Any clip length:** one-second days and two-minute days mix happily in the same film.
+## What is a memory montage?
 
-[Get Video Diary free on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8), record a few seconds today, and let this be the year you actually have the movie.
+A memory montage is a short film made by joining many brief clips from your life, usually in date order. A year in review video is a montage that covers one year. You can make one for a month as well: thirty clips at two seconds each is a one-minute film, and it's good practice for December.
 
-![Creating a memory montage from daily videos in the Video Diary app gallery](https://videodiary.io/assets/screenshot-3.png)
+## How do I make next year's video easier?
+
+Record a few seconds on most days, starting on 1 January, and keep those clips away from your camera roll. In December you'll be choosing from a year of dated clips. The [one second a day method](https://videodiary.io/guides/one-second-a-day-video-journal) is the smallest version of this habit, and the [new year diary guide](https://videodiary.io/guides/new-year-diary) helps if you haven't decided between paper, an app and video. Whatever you pick, [back the clips up](https://videodiary.io/guides/back-up-video-journal). A lost phone in November takes the film with it.
+
+## Start the 2027 film with Video Diary
+
+- **Every clip lands on its day.** Record in the app and the entry appears on the calendar.
+- **Older videos can join.** Open a day and add a clip from your photo library, one at a time.
+- **Recording and montages are free.** There's no account and no watermark. Premium adds color palettes, fonts, Face ID lock and iCloud backup.
+
+[Get Video Diary free on the App Store](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8) and film ten seconds on 1 January. That's the first shot of next year's video.
 
 ## Keep reading
 

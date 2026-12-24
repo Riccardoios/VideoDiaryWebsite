@@ -50,7 +50,7 @@
 - **One-tap recording** — open the app, tap REC, done. Front/rear camera switch.
 - **Calendar view** — every day shows its video thumbnail; scroll months of memories.
 - **Gallery view** — all videos with durations; filter All Videos / Montages.
-- **Montage maker** — combines daily videos into one movie ("Create Montage", shows progress %).
+- **Montage maker** — "Create Montage": you tap two or more videos, they are numbered, and they join in that order (not by date) at full length with their own sound. No trimming, titles or music. Checked in the 2.30 source 2026-12-24, so never write "one tap" or "automatic".
 - **Journaling prompts** — daily reflection question on the record screen (e.g. "What brings you comfort today?").
 - **Mood tracking** — attach a mood to each entry; Insight tab for patterns.
 - **Notes** — optional written note alongside each video.
@@ -134,7 +134,7 @@ Original URLs (mzstatic; append `/1284x2790bb.png` for full size):
 | 5 | `guides/video-journal-prompts.html` | video journal prompts | video diary ideas, what to say in a video diary | Has the app/habit, needs ideas |
 | 6 | `guides/private-video-diary.html` | private video diary | is video journaling private, video diary with Face ID | Privacy-anxious, high conversion |
 | 7 | `guides/video-journaling-for-mental-health.html` | video journaling for mental health | video diary therapy, video journaling for anxiety self reflection | Wellness seeker |
-| 8 | `guides/how-to-make-a-memory-montage.html` | how to make a memory montage | turn videos into a movie of memories, year in review video | Wants the montage outcome |
+| 8 | `guides/how-to-make-a-memory-montage.html` | how to make a year in review video on iPhone | year in review video free, year recap video, memory montage | Has a year of clips and wants the film; retargeted 2026-12-24 (was "how to make a memory montage") |
 | 9 | `guides/1-second-everyday-alternatives.html` | 1 second everyday alternatives | apps like 1 second everyday, 1SE alternative free | Using 1SE, dissatisfied with paywall/clip limit |
 | 10 | `guides/best-video-diary-app-ipad.html` | best video diary apps for iPad | video diary app iPad support, iPadOS video journal, 1 Second Everyday on iPad | Records at a desk or on a tablet; checking which apps have a real iPad version |
 | 11 | `guides/talk-to-camera-journal-app.html` | private video journaling apps to talk to the camera | talk to camera to process feelings, vent on camera app, local storage video journal | Wants to vent out loud in private; deciding between no-AI and AI-reply apps |

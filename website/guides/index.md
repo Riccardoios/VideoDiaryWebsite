@@ -33,7 +33,7 @@ How to start a video diary, keep it going, and choose the app to keep it in.
 - [30 video diary ideas and prompts](https://videodiary.io/guides/video-journal-prompts): Prompts for gratitude, growth and ordinary days, so you never face a blank camera.
 - [Keeping a private video diary](https://videodiary.io/guides/private-video-diary): Why privacy matters for honest journaling, and how to lock your entries down.
 - [Video journaling for mental health](https://videodiary.io/guides/video-journaling-for-mental-health): Using the camera to process emotions, track moods, and build self-awareness.
-- [How to make a memory montage](https://videodiary.io/guides/how-to-make-a-memory-montage): Turn your daily clips into one movie without editing a frame.
+- [How to make a year in review video](https://videodiary.io/guides/how-to-make-a-memory-montage): Free ways to do it on iPhone, which clips to pick, and how long to make it.
 
 ## Start your video diary today
 

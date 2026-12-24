@@ -38,7 +38,7 @@ Once a month, scroll back through your calendar. It keeps motivation alive (a fi
 
 ## Step 5: Compile the movie
 
-At the end of the month or year, combine your clips into a single film. This used to mean an evening in a video editor; modern diary apps do it in one tap. Full walkthrough here: [how to make a memory montage](https://videodiary.io/guides/how-to-make-a-memory-montage).
+At the end of the month or year, combine your clips into a single film. You can do it in a video editor, or pick the clips in a diary app and let its montage maker join them. Full walkthrough here: [how to make a year in review video](https://videodiary.io/guides/how-to-make-a-memory-montage).
 
 ## One second, or a little more?
 
@@ -64,7 +64,7 @@ Video Diary handles this workflow without locking you into the one-second constr
 - **Any clip length:** one second on autopilot days, a full thought when you need it. Multiple videos per day if the day earns it.
 - **Calendar view** shows each day's thumbnail, so your month fills up like a sticker chart.
 - **Custom reminders** nudge you at your chosen moment.
-- **One-tap montage:** Create Montage combines your daily clips into a single movie of memories, your year in a few minutes.
+- **Montage maker:** Create Montage joins the clips you pick into one film, your year in a few minutes.
 
 [Download Video Diary free](https://apps.apple.com/app/apple-store/id1606008204?pt=121784039&ct=website&mt=8) and film your first second today. Day 365 arrives either way. The only question is whether you'll have the movie.
 
@@ -72,7 +72,7 @@ Video Diary handles this workflow without locking you into the one-second constr
 
 ## Keep reading
 
-- [How to make a memory montage](https://videodiary.io/guides/how-to-make-a-memory-montage): Turn your daily clips into one movie without editing a frame.
+- [How to make a year in review video](https://videodiary.io/guides/how-to-make-a-memory-montage): Free ways to do it on iPhone, which clips to pick, and how long to make it.
 - [How to make a video diary](https://videodiary.io/guides/how-to-start-a-video-diary): A beginner's routine for recording your first entries and making the habit stick.
 - [30 video diary ideas and prompts](https://videodiary.io/guides/video-journal-prompts): Prompts for gratitude, growth and ordinary days, so you never face a blank camera.
 

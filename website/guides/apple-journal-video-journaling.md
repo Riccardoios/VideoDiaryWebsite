@@ -115,7 +115,7 @@ Reasonably. You can lock it with Face ID or your passcode, and entries synced to
 ## Keep reading
 
 - [Video journaling apps, compared](https://videodiary.io/guides/best-video-journaling-apps): Six apps tested on speed to record, privacy, clip length and price.
-- [Turn your days into a film](https://videodiary.io/guides/how-to-make-a-memory-montage): How to go from a year of daily clips to one watchable movie.
+- [How to make a year in review video](https://videodiary.io/guides/how-to-make-a-memory-montage): Free ways to do it on iPhone, which clips to pick, and how long to make it.
 - [Journals that leave AI out](https://videodiary.io/guides/journaling-apps-without-ai): Which apps still don't read, summarize or score what you record.
 
 ## Start your video diary today
